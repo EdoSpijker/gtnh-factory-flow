@@ -70,6 +70,18 @@ Every save goes through `persistCanvas` in design-store.ts:
   80 characters. Hidden tabs skip the poll. Visible tabs poll every 2 min (up to 16 min
   after failed runs); focusing a tab syncs at most once in 30 s.
 
+## Plans folder (src/lib/library/folder-sync.ts)
+
+- On a development server (or with `PLANS_DIR` set) the library is mirrored into the checkout's `plans/` folder, one
+  `<name>--<id>.json` per design (`/api/folder-plans`, `src/lib/server/folder-plans.ts`), so plans travel with git.
+  Production answers 404 and the sync stays off.
+- Three-way by stamp: the browser keeps the stamp it last agreed with the folder per design (localStorage
+  `folder-sync.v1`). One side changed: it wins. Both changed: the folder's version arrives as "<name> (from plans
+  folder)" and this browser's goes to the folder. A delete crosses over only if the other side did not change since.
+  Blank never-synced plans and shared copies (`cloud`) get no file.
+- Runs at start, 1.5 s after a library change, when the tab comes back into view (a `git pull` while away) and every
+  30 s while visible. Exam: `folder-sync.test.ts`, `src/lib/server/folder-plans.test.ts`.
+
 ## Recipe browser state
 
 `browseResource`, `browseBack` / `browseForward`, `recipeBrowserMachinePin`,

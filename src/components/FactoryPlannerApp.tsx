@@ -27,6 +27,7 @@ import { openPlanCodeFromAddress } from "@/lib/open-plan-code";
 import { forgetSharedPlanId, readSharedPlanId, syncSharedPlanAddress } from "@/lib/community/shared-link";
 import { useIsCompactViewport } from "@/lib/compact-view";
 import { startLibrarySync } from "@/lib/library/library-sync";
+import { startFolderSync } from "@/lib/library/folder-sync";
 import { startDesignTabSync } from "@/store/design-store";
 import { startLiveSessions } from "@/store/live-session";
 import { useLibraryTab } from "@/lib/library/library-tab";
@@ -218,6 +219,10 @@ export function FactoryPlannerApp() {
   // The library follows the account: sign-in starts the sync, sign-out stops
   // it, and every change here reaches the other devices a few seconds later.
   useEffect(() => startLibrarySync(), []);
+
+  // On a development server the library is also mirrored into the checkout's
+  // plans folder, so plans travel with git. Off (404) in production.
+  useEffect(() => startFolderSync(), []);
 
   // Who is signed in is asked once as the app opens. The mod's bar has no
   // account key (the Library has it), so nothing else asks before the Library

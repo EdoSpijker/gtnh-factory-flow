@@ -1,0 +1,2805 @@
+{
+  "schema": "gtnh-folder-plan.v1",
+  "meta": {
+    "id": "6fa51052-730a-4e44-ad70-14e9f361984d",
+    "name": "Sugarcane Hydrogen",
+    "createdAt": "2026-12-04T14:02:22.564Z",
+    "updatedAt": "2026-12-04T14:48:12.828Z",
+    "metaUpdatedAt": "2026-12-04T14:48:12.828Z"
+  },
+  "plan": {
+    "schemaVersion": 1,
+    "id": "6fa51052-730a-4e44-ad70-14e9f361984d",
+    "name": "Sugarcane Hydrogen",
+    "view": {
+      "canvasPattern": "dots",
+      "canvasTheme": "charcoal",
+      "fixedEdgeWidth": false,
+      "linePulseMode": false,
+      "rateUnit": "minute",
+      "leftPanelOpen": true,
+      "rightPanelOpen": true,
+      "showHiddenResources": false,
+      "favouritesOnly": false,
+      "trendsOpen": true,
+      "hiddenResourceKeys": [],
+      "favouriteResourceKeys": []
+    },
+    "solveMode": true,
+    "planMode": true,
+    "recipes": [
+      {
+        "id": "oracle:stable-2.9.2:gregtech:gt-recipe-compressor:f44ea4befd32e7a6",
+        "name": "Compressor: Plant Ball",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Compressor",
+        "minimumTier": "ULV",
+        "durationTicks": 300,
+        "eut": 2,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "minecraft:reeds",
+            "amount": 8,
+            "displayName": "Sugar Canes",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/sugar_canes-2b4a5082fb4a.png",
+            "dominantColor": "#799d53",
+            "modId": "minecraft"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.02@32020",
+            "amount": 1,
+            "displayName": "Plant Ball",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_ball-5d26b8d9828f.png",
+            "dominantColor": "#3a831e",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "compressor",
+            "label": "Compressor",
+            "kind": "single",
+            "machineType": "Compressor",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "high-pressure-steam-compressor",
+            "label": "High Pressure Steam Compressor",
+            "kind": "single",
+            "machineType": "High Pressure Steam Compressor",
+            "minimumTier": "ULV"
+          },
+          {
+            "id": "steam-compressor",
+            "label": "Steam Compressor",
+            "kind": "single",
+            "machineType": "Steam Compressor",
+            "minimumTier": "ULV"
+          },
+          {
+            "id": "hot-isostatic-pressurization-unit",
+            "label": "Hot Isostatic Pressurization Unit",
+            "kind": "multiblock",
+            "machineType": "Hot Isostatic Pressurization Unit",
+            "minimumTier": "ULV",
+            "eut": 1.5
+          },
+          {
+            "id": "large-electric-compressor",
+            "label": "Large Electric Compressor",
+            "kind": "multiblock",
+            "machineType": "Large Electric Compressor",
+            "minimumTier": "ULV",
+            "durationTicks": 150,
+            "eut": 1.8,
+            "machineConfigControls": [
+              {
+                "id": "voltageParallel",
+                "label": "Parallels per Tier",
+                "minimumKey": "per-tier-2",
+                "defaultKey": "per-tier-2",
+                "tiers": [
+                  {
+                    "key": "per-tier-2",
+                    "label": "2 per Voltage Tier",
+                    "parallelPerVoltageTier": 2,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/per_tier_2",
+                      "amount": 1,
+                      "displayName": "2 Parallels per Voltage Tier",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "pseudostable-black-hole-containment-field",
+            "label": "Pseudostable Black Hole Containment Field",
+            "kind": "multiblock",
+            "machineType": "Pseudostable Black Hole Containment Field",
+            "minimumTier": "ULV",
+            "durationTicks": 60,
+            "eut": 1.4,
+            "machineConfigControls": [
+              {
+                "id": "voltageParallel",
+                "label": "Parallels per Tier",
+                "minimumKey": "per-tier-8",
+                "defaultKey": "per-tier-8",
+                "tiers": [
+                  {
+                    "key": "per-tier-8",
+                    "label": "8 per Voltage Tier",
+                    "parallelPerVoltageTier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/per_tier_8",
+                      "amount": 1,
+                      "displayName": "8 Parallels per Voltage Tier",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "steam-squasher",
+            "label": "Steam Squasher",
+            "kind": "multiblock",
+            "machineType": "Steam Squasher",
+            "minimumTier": "ULV",
+            "durationTicks": 240,
+            "machineConfigControls": [
+              {
+                "id": "steamPressure",
+                "label": "Pressure",
+                "minimumKey": "normal",
+                "defaultKey": "normal",
+                "tiers": [
+                  {
+                    "key": "normal",
+                    "label": "Normal Pressure",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_normal",
+                      "amount": 1,
+                      "displayName": "Normal Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "high",
+                    "label": "High Pressure",
+                    "durationMultiplier": 0.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_high",
+                      "amount": 1,
+                      "displayName": "High Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "Doubles speed and steam usage",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-8",
+                "defaultKey": "fixed-8",
+                "tiers": [
+                  {
+                    "key": "fixed-8",
+                    "label": "8 Parallels",
+                    "parallelMultiplier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-8",
+                      "amount": 1,
+                      "displayName": "8 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 8"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Compressor",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.compressor:f44ea4befd32e7a6"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.compressor",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:stable-2.9.2:gregtech:gt-recipe-macerator:ad1395bb2c12f35d",
+        "name": "Macerator: Plant Mass",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Macerator",
+        "minimumTier": "LV",
+        "durationTicks": 200,
+        "eut": 30,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.02@32020",
+            "amount": 2,
+            "displayName": "Plant Ball",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_ball-5d26b8d9828f.png",
+            "dominantColor": "#3a831e",
+            "modId": "gregtech"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "dreamcraft:maceratedplantmass",
+            "amount": 1,
+            "displayName": "Plant Mass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_mass-203b8f52e4c2.png",
+            "dominantColor": "#5e9018",
+            "modId": "dreamcraft"
+          },
+          {
+            "kind": "item",
+            "id": "dreamcraft:maceratedplantmass",
+            "amount": 1,
+            "displayName": "Plant Mass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_mass-203b8f52e4c2.png",
+            "dominantColor": "#5e9018",
+            "modId": "dreamcraft"
+          },
+          {
+            "kind": "item",
+            "id": "dreamcraft:maceratedplantmass",
+            "amount": 1,
+            "displayName": "Plant Mass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_mass-203b8f52e4c2.png",
+            "dominantColor": "#5e9018",
+            "modId": "dreamcraft",
+            "chance": 0.5
+          },
+          {
+            "kind": "item",
+            "id": "dreamcraft:maceratedplantmass",
+            "amount": 1,
+            "displayName": "Plant Mass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_mass-203b8f52e4c2.png",
+            "dominantColor": "#5e9018",
+            "modId": "dreamcraft",
+            "chance": 0.25
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "macerator",
+            "label": "Macerator",
+            "kind": "single",
+            "machineType": "Macerator",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "high-pressure-steam-macerator",
+            "label": "High Pressure Steam Macerator",
+            "kind": "single",
+            "machineType": "High Pressure Steam Macerator",
+            "minimumTier": "LV"
+          },
+          {
+            "id": "steam-macerator",
+            "label": "Steam Macerator",
+            "kind": "single",
+            "machineType": "Steam Macerator",
+            "minimumTier": "LV"
+          },
+          {
+            "id": "industrial-maceration-stack",
+            "label": "Industrial Maceration Stack",
+            "kind": "multiblock",
+            "machineType": "Industrial Maceration Stack",
+            "minimumTier": "LV",
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-2",
+                "defaultKey": "fixed-2",
+                "tiers": [
+                  {
+                    "key": "fixed-2",
+                    "label": "2 Parallels",
+                    "parallelMultiplier": 2,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-2",
+                      "amount": 1,
+                      "displayName": "2 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 2"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "steam-grinder",
+            "label": "Steam Grinder",
+            "kind": "multiblock",
+            "machineType": "Steam Grinder",
+            "minimumTier": "LV",
+            "durationTicks": 160,
+            "machineConfigControls": [
+              {
+                "id": "steamPressure",
+                "label": "Pressure",
+                "minimumKey": "normal",
+                "defaultKey": "normal",
+                "tiers": [
+                  {
+                    "key": "normal",
+                    "label": "Normal Pressure",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_normal",
+                      "amount": 1,
+                      "displayName": "Normal Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "high",
+                    "label": "High Pressure",
+                    "durationMultiplier": 0.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_high",
+                      "amount": 1,
+                      "displayName": "High Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "Doubles speed and steam usage",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-8",
+                "defaultKey": "fixed-8",
+                "tiers": [
+                  {
+                    "key": "fixed-8",
+                    "label": "8 Parallels",
+                    "parallelMultiplier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-8",
+                      "amount": 1,
+                      "displayName": "8 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 8"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "windmill",
+            "label": "Windmill",
+            "kind": "multiblock",
+            "machineType": "Windmill",
+            "minimumTier": "LV",
+            "durationTicks": 1600
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Macerator",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.macerator:ad1395bb2c12f35d"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.macerator",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:stable-2.9.2:gregtech:gt-recipe-pyro:6926510eca4c5bc4",
+        "name": "Pyrolyse Oven: Fermented Biomass",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Pyrolyse Oven",
+        "minimumTier": "LV",
+        "durationTicks": 200,
+        "eut": 10,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.02@32021",
+            "amount": 1,
+            "displayName": "Bio Chaff",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/bio_chaff-0dc40785fb37.png",
+            "dominantColor": "#409022",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.integrated_circuit@2",
+            "amount": 1,
+            "displayName": "Programmed Circuit 2",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/programmed_circuit_2-b4365d052539.png",
+            "dominantColor": "#9ca18b",
+            "modId": "gregtech",
+            "consumed": false
+          },
+          {
+            "kind": "fluid",
+            "id": "water",
+            "amount": 1500,
+            "displayName": "Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "dominantColor": "#324af4"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "fluid",
+            "id": "fermentedbiomass",
+            "amount": 1500,
+            "displayName": "Fermented Biomass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-92f08b1dd0bb.png",
+            "dominantColor": "#374500"
+          }
+        ],
+        "machineConfigControls": [
+          {
+            "id": "heatingCoil",
+            "label": "Heating Coil",
+            "minimumKey": "cupronickel",
+            "defaultKey": "cupronickel",
+            "tiers": [
+              {
+                "key": "cupronickel",
+                "label": "Cupronickel",
+                "durationMultiplier": 2,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5",
+                  "amount": 1,
+                  "displayName": "Cupronickel Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 1.5x",
+                    "Heat capacity: 1801 K",
+                    "Duration multiplier: 2x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/cupronickel_coil_block-e24ceffe0649.png",
+                  "dominantColor": "#5f3623"
+                },
+                "heat": 1801
+              },
+              {
+                "key": "kanthal",
+                "label": "Kanthal",
+                "durationMultiplier": 1,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@1",
+                  "amount": 1,
+                  "displayName": "Kanthal Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 2x",
+                    "Heat capacity: 2701 K",
+                    "Duration multiplier: 1x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/kanthal_coil_block-56a127698599.png",
+                  "dominantColor": "#5b6368"
+                },
+                "heat": 2701
+              },
+              {
+                "key": "nichrome",
+                "label": "Nichrome",
+                "durationMultiplier": 0.6666666666666666,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@2",
+                  "amount": 1,
+                  "displayName": "Nichrome Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 2.5x",
+                    "Heat capacity: 3601 K",
+                    "Duration multiplier: 0.667x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nichrome_coil_block-05fecfeb8da8.png",
+                  "dominantColor": "#5e5d70"
+                },
+                "heat": 3601
+              },
+              {
+                "key": "tpv",
+                "label": "TPV-Alloy",
+                "durationMultiplier": 0.5,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@3",
+                  "amount": 1,
+                  "displayName": "TPV-Alloy Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 3x",
+                    "Heat capacity: 4501 K",
+                    "Duration multiplier: 0.5x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/tpv-alloy_coil_block-885a9c5786cc.png",
+                  "dominantColor": "#7e006b"
+                },
+                "heat": 4501
+              },
+              {
+                "key": "hss_g",
+                "label": "HSS-G",
+                "durationMultiplier": 0.4,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@4",
+                  "amount": 1,
+                  "displayName": "HSS-G Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 3.5x",
+                    "Heat capacity: 5401 K",
+                    "Duration multiplier: 0.4x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-g_coil_block-2b83c3bf53f0.png",
+                  "dominantColor": "#424201"
+                },
+                "heat": 5401
+              },
+              {
+                "key": "hss_s",
+                "label": "HSS-S",
+                "durationMultiplier": 0.3333333333333333,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@9",
+                  "amount": 1,
+                  "displayName": "HSS-S Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 4x",
+                    "Heat capacity: 6301 K",
+                    "Duration multiplier: 0.333x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-s_coil_block-674da455f764.png",
+                  "dominantColor": "#410303"
+                },
+                "heat": 6301
+              },
+              {
+                "key": "naquadah",
+                "label": "Naquadah",
+                "durationMultiplier": 0.2857142857142857,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@5",
+                  "amount": 1,
+                  "displayName": "Naquadah Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 4.5x",
+                    "Heat capacity: 7201 K",
+                    "Duration multiplier: 0.286x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_coil_block-b436a04cce16.png",
+                  "dominantColor": "#222222"
+                },
+                "heat": 7201
+              },
+              {
+                "key": "naquadah_alloy",
+                "label": "Naquadah Alloy",
+                "durationMultiplier": 0.25,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@6",
+                  "amount": 1,
+                  "displayName": "Naquadah Alloy Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 5x",
+                    "Heat capacity: 8101 K",
+                    "Duration multiplier: 0.25x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_alloy_coil_block-475d851b6beb.png",
+                  "dominantColor": "#262626"
+                },
+                "heat": 8101
+              },
+              {
+                "key": "trinium",
+                "label": "Trinium",
+                "durationMultiplier": 0.2222222222222222,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@10",
+                  "amount": 1,
+                  "displayName": "Trinium Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 5.5x",
+                    "Heat capacity: 9001 K",
+                    "Duration multiplier: 0.222x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/trinium_coil_block-6aeb20fc4638.png",
+                  "dominantColor": "#8e8e95"
+                },
+                "heat": 9001
+              },
+              {
+                "key": "electrum_flux",
+                "label": "Electrum Flux",
+                "durationMultiplier": 0.2,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@7",
+                  "amount": 1,
+                  "displayName": "Electrum Flux Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 6x",
+                    "Heat capacity: 9901 K",
+                    "Duration multiplier: 0.2x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fluxed_electrum_coil_block-305e26606f89.png",
+                  "dominantColor": "#9c8c38"
+                },
+                "heat": 9901
+              },
+              {
+                "key": "awakened_draconium",
+                "label": "Awakened Draconium",
+                "durationMultiplier": 0.18181818181818182,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@8",
+                  "amount": 1,
+                  "displayName": "Awakened Draconium Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 6.5x",
+                    "Heat capacity: 10801 K",
+                    "Duration multiplier: 0.182x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/awakened_draconium_coil_block-8be866b0fd15.png",
+                  "dominantColor": "#aa4301"
+                },
+                "heat": 10801
+              },
+              {
+                "key": "infinity",
+                "label": "Infinity",
+                "durationMultiplier": 0.16666666666666666,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@11",
+                  "amount": 1,
+                  "displayName": "Infinity Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 7x",
+                    "Heat capacity: 11701 K",
+                    "Duration multiplier: 0.167x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/infinity_coil_block-9956f783aa9b.png",
+                  "dominantColor": "#635a5a"
+                },
+                "heat": 11701
+              },
+              {
+                "key": "hypogen",
+                "label": "Hypogen",
+                "durationMultiplier": 0.15384615384615385,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@12",
+                  "amount": 1,
+                  "displayName": "Hypogen Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 7.5x",
+                    "Heat capacity: 12601 K",
+                    "Duration multiplier: 0.154x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hypogen_coil_block-dd89cb0a22b5.png",
+                  "dominantColor": "#863f18"
+                },
+                "heat": 12601
+              },
+              {
+                "key": "eternal",
+                "label": "Eternal",
+                "durationMultiplier": 0.14285714285714285,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@13",
+                  "amount": 1,
+                  "displayName": "Eternal Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 8x",
+                    "Heat capacity: 13501 K",
+                    "Duration multiplier: 0.143x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/eternal_coil_block-b878fce8ef3b.png",
+                  "dominantColor": "#061f3b"
+                },
+                "heat": 13501
+              }
+            ]
+          }
+        ],
+        "programmedCircuit": "2",
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Pyrolyse Oven",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.pyro:6926510eca4c5bc4"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.pyro",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-distillationtower:5ff76b3ac68a58da",
+        "name": "Distillation Tower: Fertilizer",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Distillation Tower",
+        "minimumTier": "MV",
+        "durationTicks": 75,
+        "eut": 120,
+        "inputs": [
+          {
+            "kind": "fluid",
+            "id": "fermentedbiomass",
+            "amount": 1000,
+            "displayName": "Fermented Biomass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-92f08b1dd0bb.png",
+            "dominantColor": "#374500"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "cropsnh:fertilizer",
+            "amount": 1,
+            "displayName": "Fertilizer",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fertilizer-486eeb830648.png",
+            "dominantColor": "#443327",
+            "modId": "cropsnh"
+          },
+          {
+            "kind": "fluid",
+            "id": "aceticacid",
+            "amount": 25,
+            "displayName": "Acetic Acid",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/acetic_acid-8e055201560f.png",
+            "dominantColor": "#a19281"
+          },
+          {
+            "kind": "fluid",
+            "id": "water",
+            "amount": 375,
+            "displayName": "Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "dominantColor": "#324af4"
+          },
+          {
+            "kind": "fluid",
+            "id": "bioethanol",
+            "amount": 150,
+            "displayName": "Ethanol",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-0395ca532614.png",
+            "dominantColor": "#ff6e00"
+          },
+          {
+            "kind": "fluid",
+            "id": "methanol",
+            "amount": 150,
+            "displayName": "Methanol",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methanol-c0ca87556247.png",
+            "dominantColor": "#8a6e00"
+          },
+          {
+            "kind": "fluid",
+            "id": "ammonia",
+            "amount": 100,
+            "displayName": "Ammonia",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-ccadcec0b30b.png",
+            "dominantColor": "#afafaf"
+          },
+          {
+            "kind": "fluid",
+            "id": "carbondioxide",
+            "amount": 400,
+            "displayName": "Carbon Dioxide",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-370a32160179.png",
+            "dominantColor": "#595959"
+          },
+          {
+            "kind": "fluid",
+            "id": "methane",
+            "amount": 600,
+            "displayName": "Methane",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methane-8d59733b0991.png",
+            "dominantColor": "#777400"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "distillation-tower",
+            "label": "Distillation Tower",
+            "kind": "multiblock",
+            "machineType": "Distillation Tower",
+            "minimumTier": "MV"
+          },
+          {
+            "id": "dangote-distillus",
+            "label": "Dangote Distillus",
+            "kind": "multiblock",
+            "machineType": "Dangote Distillus",
+            "minimumTier": "MV",
+            "durationTicks": 25,
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-12",
+                "defaultKey": "fixed-12",
+                "tiers": [
+                  {
+                    "key": "fixed-12",
+                    "label": "12 Parallels",
+                    "parallelMultiplier": 12,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-12",
+                      "amount": 1,
+                      "displayName": "12 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 12"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mega-distillation-tower",
+            "label": "Mega Distillation Tower",
+            "kind": "multiblock",
+            "machineType": "Mega Distillation Tower",
+            "minimumTier": "MV",
+            "durationTicks": 50,
+            "eut": 108,
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-256",
+                "defaultKey": "fixed-256",
+                "tiers": [
+                  {
+                    "key": "fixed-256",
+                    "label": "256 Parallels",
+                    "parallelMultiplier": 256,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-256",
+                      "amount": 1,
+                      "displayName": "256 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 256"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Distillation Tower",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.distillationtower:5ff76b3ac68a58da"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.distillationtower",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-largechemicalreactor:3e9e0ca0c9616829",
+        "name": "Large Chemical Reactor: Carbon Dioxide",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Large Chemical Reactor",
+        "minimumTier": "HV",
+        "durationTicks": 200,
+        "eut": 480,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.integrated_circuit@11",
+            "amount": 1,
+            "displayName": "Programmed Circuit 11",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/programmed_circuit_11-eb5d0a071722.png",
+            "dominantColor": "#9da28c",
+            "modId": "gregtech",
+            "consumed": false
+          },
+          {
+            "kind": "fluid",
+            "id": "methane",
+            "amount": 5000,
+            "displayName": "Methane",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methane-8d59733b0991.png",
+            "dominantColor": "#777400"
+          },
+          {
+            "kind": "fluid",
+            "id": "ic2distilledwater",
+            "amount": 10000,
+            "displayName": "Distilled Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/distilled_water-c28237774238.png",
+            "dominantColor": "#4151f5"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "fluid",
+            "id": "carbondioxide",
+            "amount": 5000,
+            "displayName": "Carbon Dioxide",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-370a32160179.png",
+            "dominantColor": "#595959"
+          },
+          {
+            "kind": "fluid",
+            "id": "hydrogen",
+            "amount": 40000,
+            "displayName": "Hydrogen",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "dominantColor": "#ff6565"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "large-chemical-reactor",
+            "label": "Large Chemical Reactor",
+            "kind": "multiblock",
+            "machineType": "Large Chemical Reactor",
+            "minimumTier": "HV"
+          },
+          {
+            "id": "mega-chemical-reactor",
+            "label": "Mega Chemical Reactor",
+            "kind": "multiblock",
+            "machineType": "Mega Chemical Reactor",
+            "minimumTier": "HV",
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-256",
+                "defaultKey": "fixed-256",
+                "tiers": [
+                  {
+                    "key": "fixed-256",
+                    "label": "256 Parallels",
+                    "parallelMultiplier": 256,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-256",
+                      "amount": 1,
+                      "displayName": "256 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 256"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "programmedCircuit": "11",
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Large Chemical Reactor",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.largechemicalreactor:3e9e0ca0c9616829"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.largechemicalreactor",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:stable-2.9.2:gregtech:gt-recipe-centrifuge:140400749d843250",
+        "name": "Centrifuge: Bio Chaff",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Centrifuge",
+        "minimumTier": "ULV",
+        "durationTicks": 300,
+        "eut": 4,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "dreamcraft:maceratedplantmass",
+            "amount": 1,
+            "displayName": "Plant Mass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/plant_mass-203b8f52e4c2.png",
+            "dominantColor": "#5e9018",
+            "modId": "dreamcraft"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.02@32021",
+            "amount": 1,
+            "displayName": "Bio Chaff",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/bio_chaff-0dc40785fb37.png",
+            "dominantColor": "#409022",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "centrifuge",
+            "label": "Centrifuge",
+            "kind": "single",
+            "machineType": "Centrifuge",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "steam-separator",
+            "label": "Steam Separator",
+            "kind": "multiblock",
+            "machineType": "Steam Separator",
+            "minimumTier": "ULV",
+            "durationTicks": 240,
+            "machineConfigControls": [
+              {
+                "id": "steamPressure",
+                "label": "Pressure",
+                "minimumKey": "normal",
+                "defaultKey": "normal",
+                "tiers": [
+                  {
+                    "key": "normal",
+                    "label": "Normal Pressure",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_normal",
+                      "amount": 1,
+                      "displayName": "Normal Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "high",
+                    "label": "High Pressure",
+                    "durationMultiplier": 0.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_high",
+                      "amount": 1,
+                      "displayName": "High Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "Doubles speed and steam usage",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-8",
+                "defaultKey": "fixed-8",
+                "tiers": [
+                  {
+                    "key": "fixed-8",
+                    "label": "8 Parallels",
+                    "parallelMultiplier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-8",
+                      "amount": 1,
+                      "displayName": "8 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 8"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Centrifuge",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.centrifuge:140400749d843250"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.centrifuge",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-distillationtower:b1942b56b0e7d692",
+        "name": "Distillation Tower: Distilled Water",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Distillation Tower",
+        "minimumTier": "MV",
+        "durationTicks": 32,
+        "eut": 120,
+        "inputs": [
+          {
+            "kind": "fluid",
+            "id": "water",
+            "amount": 1000,
+            "displayName": "Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "dominantColor": "#324af4"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "fluid",
+            "id": "ic2distilledwater",
+            "amount": 1000,
+            "displayName": "Distilled Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/distilled_water-c28237774238.png",
+            "dominantColor": "#4151f5"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "distillation-tower",
+            "label": "Distillation Tower",
+            "kind": "multiblock",
+            "machineType": "Distillation Tower",
+            "minimumTier": "MV"
+          },
+          {
+            "id": "dangote-distillus",
+            "label": "Dangote Distillus",
+            "kind": "multiblock",
+            "machineType": "Dangote Distillus",
+            "minimumTier": "MV",
+            "durationTicks": 11,
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-12",
+                "defaultKey": "fixed-12",
+                "tiers": [
+                  {
+                    "key": "fixed-12",
+                    "label": "12 Parallels",
+                    "parallelMultiplier": 12,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-12",
+                      "amount": 1,
+                      "displayName": "12 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 12"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mega-distillation-tower",
+            "label": "Mega Distillation Tower",
+            "kind": "multiblock",
+            "machineType": "Mega Distillation Tower",
+            "minimumTier": "MV",
+            "durationTicks": 21,
+            "eut": 108,
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-256",
+                "defaultKey": "fixed-256",
+                "tiers": [
+                  {
+                    "key": "fixed-256",
+                    "label": "256 Parallels",
+                    "parallelMultiplier": 256,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-256",
+                      "amount": 1,
+                      "displayName": "256 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 256"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Distillation Tower",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.distillationtower:b1942b56b0e7d692"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.distillationtower",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-electrolyzer:3f0674f0e10b4f6d",
+        "name": "Electrolyzer: Carbon Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Electrolyzer",
+        "minimumTier": "MV",
+        "durationTicks": 144,
+        "eut": 90,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30706",
+            "amount": 1,
+            "displayName": "Ethanol Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol_cell-2aa437f52179.png",
+            "dominantColor": "#8d8d8d",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "ic2:itemcellempty",
+            "amount": 6,
+            "displayName": "Empty Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
+            "dominantColor": "#808080",
+            "modId": "IC2"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2010",
+            "amount": 2,
+            "displayName": "Carbon Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dust-c421eecf1a4b.png",
+            "dominantColor": "#6b7280",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30001",
+            "amount": 6,
+            "displayName": "Hydrogen Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen_cell-4f848ba8c21b.png",
+            "dominantColor": "#968d8d",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30013",
+            "amount": 1,
+            "displayName": "Oxygen Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen_cell-78b916e2bc48.png",
+            "dominantColor": "#8d8d8d",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "electrolyzer",
+            "label": "Electrolyzer",
+            "kind": "single",
+            "machineType": "Electrolyzer",
+            "minimumTier": "MV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Electrolyzer",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.electrolyzer:3f0674f0e10b4f6d"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.electrolyzer",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-rc-2:gregtech:gt-recipe-electrolyzer:5efd89ed4d0bb4bd",
+        "name": "Electrolyzer: Carbon Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Electrolyzer",
+        "minimumTier": "MV",
+        "durationTicks": 144,
+        "eut": 90,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "ic2:itemcellempty",
+            "amount": 1,
+            "displayName": "Empty Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
+            "dominantColor": "#808080",
+            "modId": "IC2"
+          },
+          {
+            "kind": "fluid",
+            "id": "methanol",
+            "amount": 1000,
+            "displayName": "Methanol",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methanol-c0ca87556247.png",
+            "dominantColor": "#8a6e00"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2010",
+            "amount": 1,
+            "displayName": "Carbon Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dust-c421eecf1a4b.png",
+            "dominantColor": "#6b7280",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30013",
+            "amount": 1,
+            "displayName": "Oxygen Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen_cell-78b916e2bc48.png",
+            "dominantColor": "#8d8d8d",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "fluid",
+            "id": "hydrogen",
+            "amount": 4000,
+            "displayName": "Hydrogen",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "dominantColor": "#ff6565"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "electrolyzer",
+            "label": "Electrolyzer",
+            "kind": "single",
+            "machineType": "Electrolyzer",
+            "minimumTier": "MV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Electrolyzer",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.electrolyzer:5efd89ed4d0bb4bd"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.electrolyzer",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-rc-2:gregtech:gt-recipe-electrolyzer:5bf95111b2663372",
+        "name": "Electrolyzer: Carbon Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Electrolyzer",
+        "minimumTier": "MV",
+        "durationTicks": 256,
+        "eut": 90,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "ic2:itemcellempty",
+            "amount": 2,
+            "displayName": "Empty Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
+            "dominantColor": "#808080",
+            "modId": "IC2"
+          },
+          {
+            "kind": "fluid",
+            "id": "aceticacid",
+            "amount": 1000,
+            "displayName": "Acetic Acid",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/acetic_acid-8e055201560f.png",
+            "dominantColor": "#a19281"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2010",
+            "amount": 2,
+            "displayName": "Carbon Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dust-c421eecf1a4b.png",
+            "dominantColor": "#6b7280",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30013",
+            "amount": 2,
+            "displayName": "Oxygen Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen_cell-78b916e2bc48.png",
+            "dominantColor": "#8d8d8d",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "fluid",
+            "id": "hydrogen",
+            "amount": 4000,
+            "displayName": "Hydrogen",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "dominantColor": "#ff6565"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "electrolyzer",
+            "label": "Electrolyzer",
+            "kind": "single",
+            "machineType": "Electrolyzer",
+            "minimumTier": "MV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Electrolyzer",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.electrolyzer:5bf95111b2663372"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.electrolyzer",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:022a40fc4f4f2f39",
+        "name": "Canner: Ethanol Cell",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Canner",
+        "minimumTier": "ULV",
+        "durationTicks": 16,
+        "eut": 1,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "ic2:itemcellempty",
+            "amount": 1,
+            "displayName": "Empty Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
+            "dominantColor": "#808080",
+            "modId": "IC2"
+          },
+          {
+            "kind": "fluid",
+            "id": "bioethanol",
+            "amount": 1000,
+            "displayName": "Ethanol",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-0395ca532614.png",
+            "dominantColor": "#ff6e00"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30706",
+            "amount": 1,
+            "displayName": "Ethanol Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol_cell-2aa437f52179.png",
+            "dominantColor": "#8d8d8d",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "canning-machine",
+            "label": "Canning Machine",
+            "kind": "single",
+            "machineType": "Canning Machine",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "turbocan-pro",
+            "label": "TurboCan Pro",
+            "kind": "multiblock",
+            "machineType": "TurboCan Pro",
+            "minimumTier": "ULV",
+            "durationTicks": 8,
+            "machineConfigControls": [
+              {
+                "id": "voltageParallel",
+                "label": "Parallels per Tier",
+                "minimumKey": "per-tier-8",
+                "defaultKey": "per-tier-8",
+                "tiers": [
+                  {
+                    "key": "per-tier-8",
+                    "label": "8 per Voltage Tier",
+                    "parallelPerVoltageTier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/per_tier_8",
+                      "amount": 1,
+                      "displayName": "8 Parallels per Voltage Tier",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Canner",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.canner:022a40fc4f4f2f39"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.canner",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:209f934c6df1c6c5",
+        "name": "Canner: Empty Cell",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Canner",
+        "minimumTier": "ULV",
+        "durationTicks": 16,
+        "eut": 1,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30013",
+            "amount": 1,
+            "displayName": "Oxygen Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen_cell-78b916e2bc48.png",
+            "dominantColor": "#8d8d8d",
+            "modId": "gregtech"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "ic2:itemcellempty",
+            "amount": 1,
+            "displayName": "Empty Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
+            "dominantColor": "#808080",
+            "modId": "IC2"
+          },
+          {
+            "kind": "fluid",
+            "id": "oxygen",
+            "amount": 1000,
+            "displayName": "Oxygen",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-db4ce49a39d6.png",
+            "dominantColor": "#00799e"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "canning-machine",
+            "label": "Canning Machine",
+            "kind": "single",
+            "machineType": "Canning Machine",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "turbocan-pro",
+            "label": "TurboCan Pro",
+            "kind": "multiblock",
+            "machineType": "TurboCan Pro",
+            "minimumTier": "ULV",
+            "durationTicks": 8,
+            "machineConfigControls": [
+              {
+                "id": "voltageParallel",
+                "label": "Parallels per Tier",
+                "minimumKey": "per-tier-8",
+                "defaultKey": "per-tier-8",
+                "tiers": [
+                  {
+                    "key": "per-tier-8",
+                    "label": "8 per Voltage Tier",
+                    "parallelPerVoltageTier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/per_tier_8",
+                      "amount": 1,
+                      "displayName": "8 Parallels per Voltage Tier",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Canner",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.canner:209f934c6df1c6c5"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.canner",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:3f3f7ebd8239e893",
+        "name": "Canner: Empty Cell",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Canner",
+        "minimumTier": "ULV",
+        "durationTicks": 16,
+        "eut": 1,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@30001",
+            "amount": 1,
+            "displayName": "Hydrogen Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen_cell-4f848ba8c21b.png",
+            "dominantColor": "#968d8d",
+            "modId": "gregtech"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "ic2:itemcellempty",
+            "amount": 1,
+            "displayName": "Empty Cell",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
+            "dominantColor": "#808080",
+            "modId": "IC2"
+          },
+          {
+            "kind": "fluid",
+            "id": "hydrogen",
+            "amount": 1000,
+            "displayName": "Hydrogen",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "dominantColor": "#ff6565"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "canning-machine",
+            "label": "Canning Machine",
+            "kind": "single",
+            "machineType": "Canning Machine",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "turbocan-pro",
+            "label": "TurboCan Pro",
+            "kind": "multiblock",
+            "machineType": "TurboCan Pro",
+            "minimumTier": "ULV",
+            "durationTicks": 8,
+            "machineConfigControls": [
+              {
+                "id": "voltageParallel",
+                "label": "Parallels per Tier",
+                "minimumKey": "per-tier-8",
+                "defaultKey": "per-tier-8",
+                "tiers": [
+                  {
+                    "key": "per-tier-8",
+                    "label": "8 per Voltage Tier",
+                    "parallelPerVoltageTier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/per_tier_8",
+                      "amount": 1,
+                      "displayName": "8 Parallels per Voltage Tier",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Canner",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.canner:3f3f7ebd8239e893"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.canner",
+          "specialValue": 0
+        }
+      }
+    ],
+    "nodes": [
+      {
+        "id": "node-4c92b083-fbf5-4f87-8e52-0b4dd368acd2",
+        "recipeId": "oracle:stable-2.9.2:gregtech:gt-recipe-compressor:f44ea4befd32e7a6",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "compressor",
+        "enabled": true,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-0fe714d8-c23d-4e47-9c58-006e35f56d19",
+        "recipeId": "oracle:stable-2.9.2:gregtech:gt-recipe-macerator:ad1395bb2c12f35d",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "macerator",
+        "enabled": true,
+        "position": {
+          "x": 440,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-6c4ce4a7-0a74-47ce-ad9b-723b2a8a6bfe",
+        "recipeId": "oracle:stable-2.9.2:gregtech:gt-recipe-centrifuge:140400749d843250",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "centrifuge",
+        "enabled": true,
+        "position": {
+          "x": 880,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
+        "recipeId": "oracle:stable-2.9.2:gregtech:gt-recipe-pyro:6926510eca4c5bc4",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "powerEuT": 512,
+        "hatchVoltageTier": "HV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "enabled": true,
+        "position": {
+          "x": 1320,
+          "y": 0
+        },
+        "coilTier": "nichrome"
+      },
+      {
+        "id": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-distillationtower:5ff76b3ac68a58da",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "powerEuT": 512,
+        "hatchVoltageTier": "HV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "machineHandlerId": "distillation-tower",
+        "enabled": true,
+        "position": {
+          "x": 1700,
+          "y": -20
+        }
+      },
+      {
+        "id": "node-55b4af04-4a9e-44a1-9114-d29a611d04d6",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-largechemicalreactor:3e9e0ca0c9616829",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "powerEuT": 512,
+        "hatchVoltageTier": "HV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "machineHandlerId": "large-chemical-reactor",
+        "enabled": true,
+        "position": {
+          "x": 2200,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-fb47b666-6768-407f-95e0-a5f273f901f4",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-distillationtower:b1942b56b0e7d692",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "powerEuT": 512,
+        "hatchVoltageTier": "HV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "machineHandlerId": "distillation-tower",
+        "enabled": true,
+        "position": {
+          "x": 1760,
+          "y": 320
+        }
+      },
+      {
+        "id": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-electrolyzer:3f0674f0e10b4f6d",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "electrolyzer",
+        "enabled": true,
+        "position": {
+          "x": 2640,
+          "y": -320
+        }
+      },
+      {
+        "id": "node-2e37f946-897e-443a-8358-574085ffb0e4",
+        "recipeId": "oracle:local-2.9.0-rc-2:gregtech:gt-recipe-electrolyzer:5efd89ed4d0bb4bd",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "electrolyzer",
+        "enabled": true,
+        "position": {
+          "x": 2640,
+          "y": -60
+        }
+      },
+      {
+        "id": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
+        "recipeId": "oracle:local-2.9.0-rc-2:gregtech:gt-recipe-electrolyzer:5bf95111b2663372",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "electrolyzer",
+        "enabled": true,
+        "position": {
+          "x": 2640,
+          "y": 200
+        }
+      },
+      {
+        "id": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:022a40fc4f4f2f39",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "canning-machine",
+        "enabled": true,
+        "position": {
+          "x": 3080,
+          "y": -320
+        }
+      },
+      {
+        "id": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:209f934c6df1c6c5",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "canning-machine",
+        "enabled": true,
+        "position": {
+          "x": 3080,
+          "y": -60
+        }
+      },
+      {
+        "id": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:3f3f7ebd8239e893",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "machineHandlerId": "canning-machine",
+        "enabled": true,
+        "position": {
+          "x": 3080,
+          "y": 200
+        }
+      }
+    ],
+    "storages": [
+      {
+        "id": "storage-43eee5b3-4527-4629-ad0c-150c5eedef4b",
+        "kind": "fluid",
+        "resourceId": "hydrogen",
+        "displayName": "Hydrogen",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+        "dominantColor": "#ff6565",
+        "targetPerSecond": 1200,
+        "targetMode": "exact",
+        "position": {
+          "x": 3580,
+          "y": 380
+        }
+      },
+      {
+        "id": "storage-cc920b53-de9b-49e2-8af0-2f42b4443d9b",
+        "kind": "item",
+        "resourceId": "minecraft:reeds",
+        "displayName": "Sugar Canes",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/sugar_canes-2b4a5082fb4a.png",
+        "dominantColor": "#799d53",
+        "position": {
+          "x": -300,
+          "y": 40
+        }
+      },
+      {
+        "id": "storage-ff09af20-183f-4ccf-afa7-0e71cbcc1741",
+        "kind": "fluid",
+        "resourceId": "water",
+        "displayName": "Water",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+        "dominantColor": "#324af4",
+        "position": {
+          "x": -300,
+          "y": 120
+        }
+      },
+      {
+        "id": "storage-268433a4-65c8-42e8-9851-be4d131bf05c",
+        "kind": "item",
+        "resourceId": "cropsnh:fertilizer",
+        "displayName": "Fertilizer",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fertilizer-486eeb830648.png",
+        "dominantColor": "#443327",
+        "position": {
+          "x": 3580,
+          "y": 60
+        }
+      },
+      {
+        "id": "storage-2d76851c-3fe4-4983-875f-c34e9f46e260",
+        "kind": "fluid",
+        "resourceId": "water",
+        "displayName": "Water",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+        "dominantColor": "#324af4",
+        "position": {
+          "x": 3580,
+          "y": 140
+        }
+      },
+      {
+        "id": "storage-a6799e9f-c86d-4b9a-87bd-f05a4f8e36af",
+        "kind": "fluid",
+        "resourceId": "ammonia",
+        "displayName": "Ammonia",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-ccadcec0b30b.png",
+        "dominantColor": "#afafaf",
+        "position": {
+          "x": 3580,
+          "y": 220
+        }
+      },
+      {
+        "id": "storage-4fe63517-7079-49b2-ae43-8b35f3335eaf",
+        "kind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2010",
+        "displayName": "Carbon Dust",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dust-c421eecf1a4b.png",
+        "dominantColor": "#6b7280",
+        "position": {
+          "x": 3580,
+          "y": -280
+        }
+      },
+      {
+        "id": "storage-1c0a3a52-d198-4fd0-92d6-35e8d4b03e98",
+        "kind": "fluid",
+        "resourceId": "oxygen",
+        "displayName": "Oxygen",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-db4ce49a39d6.png",
+        "dominantColor": "#00799e",
+        "position": {
+          "x": 3580,
+          "y": -20
+        }
+      },
+      {
+        "id": "storage-fca36c63-36f6-4788-9f0c-670e2019315a",
+        "kind": "fluid",
+        "resourceId": "carbondioxide",
+        "displayName": "Carbon Dioxide",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-370a32160179.png",
+        "dominantColor": "#595959",
+        "drainMode": "trash",
+        "position": {
+          "x": 3580,
+          "y": 300
+        }
+      }
+    ],
+    "annotations": [
+      {
+        "id": "annotation-85b9b893-ed76-469f-a564-d36fbe6a4945",
+        "kind": "box",
+        "text": "Machines",
+        "position": {
+          "x": -60,
+          "y": -380
+        },
+        "size": {
+          "width": 3520,
+          "height": 1000
+        }
+      }
+    ],
+    "pockets": [],
+    "edges": [
+      {
+        "id": "edge-13535833-e7a7-4def-8ecc-46b010431fbe",
+        "source": "node-4c92b083-fbf5-4f87-8e52-0b4dd368acd2",
+        "target": "node-0fe714d8-c23d-4e47-9c58-006e35f56d19",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.02%4032020:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.02%4032020:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.02@32020",
+        "label": "Plant Ball"
+      },
+      {
+        "id": "edge-1475a7de-12d7-4798-b33b-f47e1772fcdc",
+        "source": "node-0fe714d8-c23d-4e47-9c58-006e35f56d19",
+        "target": "node-6c4ce4a7-0a74-47ce-ad9b-723b2a8a6bfe",
+        "sourceHandle": "output:item:dreamcraft%3Amaceratedplantmass:0",
+        "targetHandle": "input:item:dreamcraft%3Amaceratedplantmass:0",
+        "resourceKind": "item",
+        "resourceId": "dreamcraft:maceratedplantmass",
+        "label": "Plant Mass"
+      },
+      {
+        "id": "edge-1b9ad41d-bc67-4014-8045-8bd52b65ae3c",
+        "source": "node-6c4ce4a7-0a74-47ce-ad9b-723b2a8a6bfe",
+        "target": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.02%4032021:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.02%4032021:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.02@32021",
+        "label": "Bio Chaff"
+      },
+      {
+        "id": "edge-d928a9ba-102b-4712-9c77-7fc19485b21b",
+        "source": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
+        "target": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "sourceHandle": "output:fluid:fermentedbiomass:0",
+        "targetHandle": "input:fluid:fermentedbiomass:0",
+        "resourceKind": "fluid",
+        "resourceId": "fermentedbiomass",
+        "label": "Fermented Biomass"
+      },
+      {
+        "id": "edge-49b8bd5e-de81-4481-9dd1-d3c882a9f6f5",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "node-55b4af04-4a9e-44a1-9114-d29a611d04d6",
+        "sourceHandle": "output:fluid:methane:7",
+        "targetHandle": "input:fluid:methane:1",
+        "resourceKind": "fluid",
+        "resourceId": "methane",
+        "label": "Methane"
+      },
+      {
+        "id": "edge-1e6584d6-70dc-4d5c-a0ef-ff21ea5b90fd",
+        "source": "node-55b4af04-4a9e-44a1-9114-d29a611d04d6",
+        "target": "storage-43eee5b3-4527-4629-ad0c-150c5eedef4b",
+        "sourceHandle": "output:fluid:hydrogen:1",
+        "targetHandle": "input:fluid:hydrogen",
+        "resourceKind": "fluid",
+        "resourceId": "hydrogen",
+        "label": "Hydrogen"
+      },
+      {
+        "id": "edge-d396d8fa-14d2-485f-be2b-3ffdba8c7ba5",
+        "source": "storage-cc920b53-de9b-49e2-8af0-2f42b4443d9b",
+        "target": "node-4c92b083-fbf5-4f87-8e52-0b4dd368acd2",
+        "sourceHandle": "output:item:minecraft%3Areeds",
+        "targetHandle": "input:item:minecraft%3Areeds:0",
+        "resourceKind": "item",
+        "resourceId": "minecraft:reeds",
+        "label": "Sugar Canes"
+      },
+      {
+        "id": "edge-a7038a37-e5c1-44d3-9c02-63688d0683f6",
+        "source": "storage-ff09af20-183f-4ccf-afa7-0e71cbcc1741",
+        "target": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
+        "sourceHandle": "output:fluid:water",
+        "targetHandle": "input:fluid:water:2",
+        "resourceKind": "fluid",
+        "resourceId": "water",
+        "label": "Water"
+      },
+      {
+        "id": "edge-4e23d6d3-87e2-48a4-a618-91d99a7add0e",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "storage-268433a4-65c8-42e8-9851-be4d131bf05c",
+        "sourceHandle": "output:item:cropsnh%3Afertilizer:0",
+        "targetHandle": "input:item:cropsnh%3Afertilizer",
+        "resourceKind": "item",
+        "resourceId": "cropsnh:fertilizer",
+        "label": "Fertilizer"
+      },
+      {
+        "id": "edge-ab283600-b3c4-4664-ba35-bb5bba3ed08c",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "storage-2d76851c-3fe4-4983-875f-c34e9f46e260",
+        "sourceHandle": "output:fluid:water:2",
+        "targetHandle": "input:fluid:water",
+        "resourceKind": "fluid",
+        "resourceId": "water",
+        "label": "Water"
+      },
+      {
+        "id": "edge-070ade15-bd48-4221-ba08-4a99cfa038df",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "storage-a6799e9f-c86d-4b9a-87bd-f05a4f8e36af",
+        "sourceHandle": "output:fluid:ammonia:5",
+        "targetHandle": "input:fluid:ammonia",
+        "resourceKind": "fluid",
+        "resourceId": "ammonia",
+        "label": "Ammonia"
+      },
+      {
+        "id": "edge-03dd7245-67d7-4ce6-9d60-e386e3c0e6e9",
+        "source": "node-fb47b666-6768-407f-95e0-a5f273f901f4",
+        "target": "node-55b4af04-4a9e-44a1-9114-d29a611d04d6",
+        "sourceHandle": "output:fluid:ic2distilledwater:0",
+        "targetHandle": "input:fluid:ic2distilledwater:2",
+        "resourceKind": "fluid",
+        "resourceId": "ic2distilledwater",
+        "label": "Distilled Water"
+      },
+      {
+        "id": "edge-ef485240-53a4-4e90-bcd6-e2a8f9ae2a9c",
+        "source": "storage-ff09af20-183f-4ccf-afa7-0e71cbcc1741",
+        "target": "node-fb47b666-6768-407f-95e0-a5f273f901f4",
+        "sourceHandle": "output:fluid:water",
+        "targetHandle": "input:fluid:water:0",
+        "resourceKind": "fluid",
+        "resourceId": "water",
+        "label": "Water"
+      },
+      {
+        "id": "edge-44a24ee4-b255-4828-bec0-9efe3cd784b6",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
+        "sourceHandle": "output:fluid:bioethanol:3",
+        "targetHandle": "input:fluid:bioethanol:1",
+        "resourceKind": "fluid",
+        "resourceId": "bioethanol",
+        "label": "Ethanol"
+      },
+      {
+        "id": "edge-35d0f04e-d3d4-499a-b20c-2a299ce0ae0c",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "node-2e37f946-897e-443a-8358-574085ffb0e4",
+        "sourceHandle": "output:fluid:methanol:4",
+        "targetHandle": "input:fluid:methanol:1",
+        "resourceKind": "fluid",
+        "resourceId": "methanol",
+        "label": "Methanol"
+      },
+      {
+        "id": "edge-17a3261a-79a2-4557-a539-03eb15760c82",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
+        "sourceHandle": "output:fluid:aceticacid:1",
+        "targetHandle": "input:fluid:aceticacid:1",
+        "resourceKind": "fluid",
+        "resourceId": "aceticacid",
+        "label": "Acetic Acid"
+      },
+      {
+        "id": "edge-3ac38d8d-1cf2-4013-89f7-efed3662b5ea",
+        "source": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
+        "target": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030706:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030706:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@30706",
+        "label": "Ethanol Cell"
+      },
+      {
+        "id": "edge-f9c522a8-5428-46ca-ba01-45c10cc09998",
+        "source": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "target": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030013:2",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030013:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@30013",
+        "label": "Oxygen Cell"
+      },
+      {
+        "id": "edge-912d4a58-db86-4220-96c8-2e95cc5a362d",
+        "source": "node-2e37f946-897e-443a-8358-574085ffb0e4",
+        "target": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030013:1",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030013:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@30013",
+        "label": "Oxygen Cell"
+      },
+      {
+        "id": "edge-7247a976-fe2a-4f55-a04f-cc60c1adaf9b",
+        "source": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
+        "target": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030013:1",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030013:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@30013",
+        "label": "Oxygen Cell"
+      },
+      {
+        "id": "edge-a2de37ef-014a-47f5-817f-588e88ff71b6",
+        "source": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "target": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030001:1",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030001:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@30001",
+        "label": "Hydrogen Cell"
+      },
+      {
+        "id": "edge-c5ffe39d-0e80-4f53-9586-9afc59319a46",
+        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "target": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
+        "targetHandle": "input:item:ic2%3Aitemcellempty:1",
+        "resourceKind": "item",
+        "resourceId": "ic2:itemcellempty",
+        "label": "Empty Cell"
+      },
+      {
+        "id": "edge-8ff7e642-7fa7-4c94-92d5-454dd65c7e46",
+        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "target": "node-2e37f946-897e-443a-8358-574085ffb0e4",
+        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
+        "targetHandle": "input:item:ic2%3Aitemcellempty:0",
+        "resourceKind": "item",
+        "resourceId": "ic2:itemcellempty",
+        "label": "Empty Cell"
+      },
+      {
+        "id": "edge-6ab8823c-15a9-4cc6-a7f7-f765e5db8516",
+        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "target": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
+        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
+        "targetHandle": "input:item:ic2%3Aitemcellempty:0",
+        "resourceKind": "item",
+        "resourceId": "ic2:itemcellempty",
+        "label": "Empty Cell"
+      },
+      {
+        "id": "edge-9e301505-c589-4cec-8213-2061fdb46d63",
+        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "target": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
+        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
+        "targetHandle": "input:item:ic2%3Aitemcellempty:0",
+        "resourceKind": "item",
+        "resourceId": "ic2:itemcellempty",
+        "label": "Empty Cell"
+      },
+      {
+        "id": "edge-6a28204d-0900-4ae1-8c32-5038235e3c9e",
+        "source": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
+        "target": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
+        "targetHandle": "input:item:ic2%3Aitemcellempty:1",
+        "resourceKind": "item",
+        "resourceId": "ic2:itemcellempty",
+        "label": "Empty Cell"
+      },
+      {
+        "id": "edge-4a9096f4-561d-4346-a255-7f93ae86150e",
+        "source": "node-2e37f946-897e-443a-8358-574085ffb0e4",
+        "target": "storage-43eee5b3-4527-4629-ad0c-150c5eedef4b",
+        "sourceHandle": "output:fluid:hydrogen:2",
+        "targetHandle": "input:fluid:hydrogen",
+        "resourceKind": "fluid",
+        "resourceId": "hydrogen",
+        "label": "Hydrogen"
+      },
+      {
+        "id": "edge-02f087f3-eb0f-41b0-89d6-42de7fdf0fa8",
+        "source": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
+        "target": "storage-43eee5b3-4527-4629-ad0c-150c5eedef4b",
+        "sourceHandle": "output:fluid:hydrogen:2",
+        "targetHandle": "input:fluid:hydrogen",
+        "resourceKind": "fluid",
+        "resourceId": "hydrogen",
+        "label": "Hydrogen"
+      },
+      {
+        "id": "edge-825e36a1-061b-4157-83b0-6f070bc2230b",
+        "source": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
+        "target": "storage-43eee5b3-4527-4629-ad0c-150c5eedef4b",
+        "sourceHandle": "output:fluid:hydrogen:1",
+        "targetHandle": "input:fluid:hydrogen",
+        "resourceKind": "fluid",
+        "resourceId": "hydrogen",
+        "label": "Hydrogen"
+      },
+      {
+        "id": "edge-aa183d9d-1c94-4fa8-88fa-1965f7e75527",
+        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
+        "target": "storage-1c0a3a52-d198-4fd0-92d6-35e8d4b03e98",
+        "sourceHandle": "output:fluid:oxygen:1",
+        "targetHandle": "input:fluid:oxygen",
+        "resourceKind": "fluid",
+        "resourceId": "oxygen",
+        "label": "Oxygen"
+      },
+      {
+        "id": "edge-431ca49f-6346-46b4-b160-e53d361da297",
+        "source": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
+        "target": "storage-4fe63517-7079-49b2-ae43-8b35f3335eaf",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402010:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402010",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2010",
+        "label": "Carbon Dust"
+      },
+      {
+        "id": "edge-764c1538-4f0e-449d-85fa-a17a46c3d350",
+        "source": "node-2e37f946-897e-443a-8358-574085ffb0e4",
+        "target": "storage-4fe63517-7079-49b2-ae43-8b35f3335eaf",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402010:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402010",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2010",
+        "label": "Carbon Dust"
+      },
+      {
+        "id": "edge-a5b3177a-c908-419e-8a44-993cde4d248e",
+        "source": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
+        "target": "storage-4fe63517-7079-49b2-ae43-8b35f3335eaf",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402010:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402010",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2010",
+        "label": "Carbon Dust"
+      },
+      {
+        "id": "edge-f2bfc7e5-10cd-46c1-8c4c-66872c7c7a8c",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "storage-fca36c63-36f6-4788-9f0c-670e2019315a",
+        "sourceHandle": "output:fluid:carbondioxide:6",
+        "targetHandle": "input:fluid:carbondioxide",
+        "resourceKind": "fluid",
+        "resourceId": "carbondioxide",
+        "label": "Carbon Dioxide"
+      },
+      {
+        "id": "edge-b9081029-6660-4301-8571-f502e1e4a705",
+        "source": "node-55b4af04-4a9e-44a1-9114-d29a611d04d6",
+        "target": "storage-fca36c63-36f6-4788-9f0c-670e2019315a",
+        "sourceHandle": "output:fluid:carbondioxide:0",
+        "targetHandle": "input:fluid:carbondioxide",
+        "resourceKind": "fluid",
+        "resourceId": "carbondioxide",
+        "label": "Carbon Dioxide"
+      }
+    ],
+    "fuelProfiles": [
+      {
+        "id": "benzene",
+        "name": "Benzene",
+        "fuelFluidId": "benzene",
+        "euPerLiter": 32000,
+        "notes": "GTNH generator fuel value."
+      },
+      {
+        "id": "biodiesel",
+        "name": "Biodiesel",
+        "fuelFluidId": "biodiesel",
+        "euPerLiter": 12800,
+        "notes": "GTNH generator fuel value."
+      },
+      {
+        "id": "steam",
+        "name": "Steam",
+        "fuelFluidId": "steam",
+        "euPerLiter": 16,
+        "notes": "GTNH steam turbine value."
+      }
+    ],
+    "selectedFuelProfileId": "biodiesel",
+    "notes": "Dataset-backed plan. Recipes must come from a normalized GTNH dataset.",
+    "metadata": {
+      "createdAt": "2026-12-04T14:02:22.204Z",
+      "updatedAt": "2026-12-04T14:48:11.259Z"
+    }
+  }
+}

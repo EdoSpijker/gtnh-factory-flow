@@ -40,9 +40,10 @@ async function resolveDownload() {
     return resolveDailyArtifact();
   }
 
-  const stableUrl = stableDownloadUrl(versionLabel, packKind);
-  if (await canHead(stableUrl)) {
-    return { url: stableUrl, headers: {} };
+  for (const stableUrl of stableDownloadUrls(versionLabel, packKind)) {
+    if (await canHead(stableUrl)) {
+      return { url: stableUrl, headers: {} };
+    }
   }
 
   return {
@@ -71,12 +72,18 @@ async function resolveDailyArtifact() {
   };
 }
 
-function stableDownloadUrl(version, kind) {
+function stableDownloadUrls(version, kind) {
+  // The pack names its newest supported Java in the file name, and that moves
+  // between releases (2.9.2 ships Java_17-26): try the known ranges newest first.
+  // Local to the function: the top-level await above calls it before module
+  // constants below it are initialized.
+  const javaRanges = ["17-26", "17-25"];
   const encoded = encodeURIComponent(version);
-  if (kind === "client") {
-    return `https://downloads.gtnewhorizons.com/Multi_mc_downloads/GT_New_Horizons_${encoded}_Java_17-25.zip`;
-  }
-  return `https://downloads.gtnewhorizons.com/ServerPacks/GT_New_Horizons_${encoded}_Server_Java_17-25.zip`;
+  return javaRanges.map((range) =>
+    kind === "client"
+      ? `https://downloads.gtnewhorizons.com/Multi_mc_downloads/GT_New_Horizons_${encoded}_Java_${range}.zip`
+      : `https://downloads.gtnewhorizons.com/ServerPacks/GT_New_Horizons_${encoded}_Server_Java_${range}.zip`,
+  );
 }
 
 async function canHead(url) {

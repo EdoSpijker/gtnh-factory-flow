@@ -85,6 +85,14 @@ if (!existsSync(recipeDatasetPath)) {
   );
 }
 
+// Saved plans name recipes by id: a new pack keeps the previous dataset's ids
+// for unchanged recipes. Must run after normalize and before the indexes.
+const carryRecipeIdsFrom = process.env.GTNH_CARRY_RECIPE_IDS_FROM;
+if (carryRecipeIdsFrom) {
+  console.log(`Carrying recipe ids from ${carryRecipeIdsFrom} into ${versionId}.`);
+  await carryRecipeIds(carryRecipeIdsFrom, recipeDatasetPath, path.join(outDir, "oracle", "recipe-id-carry.json"));
+}
+
 console.log(`Validating dataset for ${versionId}.`);
 const datasetStats = await readDatasetStatsAndValidate(recipeDatasetPath);
 const postProcessMaxDatasetBytes = positiveIntEnv(
@@ -289,6 +297,25 @@ async function finalizeRenderedIcons(datasetPath, datasetOutDir) {
 
   if (exitCode !== 0) {
     throw new Error(`Standalone icon finalization failed with exit code ${exitCode}.`);
+  }
+}
+
+async function carryRecipeIds(previousRecipesPath, datasetPath, reportPath) {
+  await fs.mkdir(path.dirname(reportPath), { recursive: true });
+  const exitCode = await new Promise((resolve) => {
+    const child = spawn(
+      "node",
+      ["tools/dataset-pipeline/scripts/carry-recipe-ids.mjs", previousRecipesPath, datasetPath, reportPath],
+      {
+        stdio: "inherit",
+        env: process.env,
+      },
+    );
+    child.on("exit", (code) => resolve(code ?? 1));
+  });
+
+  if (exitCode !== 0) {
+    throw new Error(`Recipe id carry failed with exit code ${exitCode}.`);
   }
 }
 

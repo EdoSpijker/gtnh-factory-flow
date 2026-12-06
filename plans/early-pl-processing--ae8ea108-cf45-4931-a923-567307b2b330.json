@@ -4,8 +4,8 @@
     "id": "ae8ea108-cf45-4931-a923-567307b2b330",
     "name": "Early Pl processing",
     "createdAt": "2026-12-04T12:13:41.744Z",
-    "updatedAt": "2026-12-04T13:42:24.277Z",
-    "metaUpdatedAt": "2026-12-04T13:42:24.277Z"
+    "updatedAt": "2026-12-05T06:38:37.230Z",
+    "metaUpdatedAt": "2026-12-05T06:38:37.230Z"
   },
   "plan": {
     "schemaVersion": 1,
@@ -62,8 +62,8 @@
             "id": "aqua regia",
             "amount": 18000,
             "displayName": "Aqua Regia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/aqua_regia-1c3ad60809dc.png",
-            "dominantColor": "#cf9029"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/aqua_regia-14866a0aa159.png",
+            "dominantColor": "#cf8f29"
           }
         ],
         "outputs": [
@@ -81,8 +81,8 @@
             "id": "platinum concentrate",
             "amount": 18000,
             "displayName": "Platinum Concentrate",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/platinum_concentrate-cd9bfa9936b8.png",
-            "dominantColor": "#cfcfa3"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/platinum_concentrate-2cb4504df744.png",
+            "dominantColor": "#cfcfa2"
           }
         ],
         "machineHandlers": [
@@ -180,7 +180,7 @@
             "id": "molten.potassium disulfate",
             "amount": 360,
             "displayName": "Molten Potassium Disulfate",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/molten_potassium_disulfate-ce3a9b9ef6f5.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/molten_potassium_disulfate-571a8ad83f46.png",
             "dominantColor": "#e5ab5d"
           }
         ],
@@ -199,7 +199,7 @@
             "id": "rhodium sulfate",
             "amount": 360,
             "displayName": "Rhodium Sulfate",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/rhodium_sulfate-67a5a343a3e2.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/rhodium_sulfate-63449ca7c2e1.png",
             "dominantColor": "#c18a45"
           }
         ],
@@ -1607,15 +1607,15 @@
             "id": "platinum concentrate",
             "amount": 36000,
             "displayName": "Platinum Concentrate",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/platinum_concentrate-cd9bfa9936b8.png",
-            "dominantColor": "#cfcfa3"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/platinum_concentrate-2cb4504df744.png",
+            "dominantColor": "#cfcfa2"
           },
           {
             "kind": "fluid",
             "id": "ammonium chloride",
             "amount": 3600,
             "displayName": "Ammonium Chloride",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonium_chloride-17de67f6d1f2.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonium_chloride-83143b482c73.png",
             "dominantColor": "#cfcfcf"
           }
         ],
@@ -1643,15 +1643,15 @@
             "id": "palladium enriched ammonia",
             "amount": 3600,
             "displayName": "Palladium Enriched Ammonia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/palladium_enriched_ammonia-f3445e6c1968.png",
-            "dominantColor": "#909090"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/palladium_enriched_ammonia-d5d701394966.png",
+            "dominantColor": "#8f8f8f"
           },
           {
             "kind": "fluid",
             "id": "nitrogendioxide",
             "amount": 9000,
             "displayName": "Nitrogen Dioxide",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitrogen_dioxide-7e44f39336f6.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitrogen_dioxide-e9ffc92218f0.png",
             "dominantColor": "#c8feff"
           },
           {
@@ -1659,7 +1659,7 @@
             "id": "hydrochloricacid_gt5u",
             "amount": 27000,
             "displayName": "Hydrochloric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-dd760cf2086c.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-849934429920.png",
             "dominantColor": "#94a29f"
           }
         ],
@@ -1957,7 +1957,7 @@
             "id": "chlorine",
             "amount": 87,
             "displayName": "Chlorine",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/chlorine-443ab974ce5e.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/chlorine-7c865ba91d35.png",
             "dominantColor": "#256f6f"
           }
         ],
@@ -3474,7 +3474,7 @@
             "id": "hydrochloricacid_gt5u",
             "amount": 1000,
             "displayName": "Hydrochloric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-dd760cf2086c.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-849934429920.png",
             "dominantColor": "#94a29f"
           },
           {
@@ -3482,8 +3482,8 @@
             "id": "ammonia",
             "amount": 1000,
             "displayName": "Ammonia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-ccadcec0b30b.png",
-            "dominantColor": "#afafaf"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-f5ded482c7a7.png",
+            "dominantColor": "#aeaeae"
           }
         ],
         "outputs": [
@@ -3492,7 +3492,7 @@
             "id": "ammonium chloride",
             "amount": 1000,
             "displayName": "Ammonium Chloride",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonium_chloride-17de67f6d1f2.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonium_chloride-83143b482c73.png",
             "dominantColor": "#cfcfcf"
           }
         ],
@@ -3591,8 +3591,8 @@
             "id": "nitricacid",
             "amount": 1000,
             "displayName": "Nitric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitric_acid-6e66ee7d84dd.png",
-            "dominantColor": "#bbb88b"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitric_acid-60c549d2d4df.png",
+            "dominantColor": "#bbb78a"
           }
         ],
         "outputs": [
@@ -3610,8 +3610,8 @@
             "id": "aqua regia",
             "amount": 4000,
             "displayName": "Aqua Regia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/aqua_regia-1c3ad60809dc.png",
-            "dominantColor": "#cf9029"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/aqua_regia-14866a0aa159.png",
+            "dominantColor": "#cf8f29"
           }
         ],
         "machineHandlers": [
@@ -3681,7 +3681,7 @@
             "id": "hydrochloricacid_gt5u",
             "amount": 1000,
             "displayName": "Hydrochloric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-dd760cf2086c.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-849934429920.png",
             "dominantColor": "#94a29f"
           }
         ],
@@ -3796,7 +3796,7 @@
             "id": "nitrogendioxide",
             "amount": 2000,
             "displayName": "Nitrogen Dioxide",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitrogen_dioxide-7e44f39336f6.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitrogen_dioxide-e9ffc92218f0.png",
             "dominantColor": "#c8feff"
           },
           {
@@ -3804,7 +3804,7 @@
             "id": "oxygen",
             "amount": 1000,
             "displayName": "Oxygen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-db4ce49a39d6.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-7d05b1d0b0a5.png",
             "dominantColor": "#00799e"
           },
           {
@@ -3812,7 +3812,7 @@
             "id": "water",
             "amount": 1000,
             "displayName": "Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
             "dominantColor": "#324af4"
           }
         ],
@@ -3822,8 +3822,8 @@
             "id": "nitricacid",
             "amount": 2000,
             "displayName": "Nitric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitric_acid-6e66ee7d84dd.png",
-            "dominantColor": "#bbb88b"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitric_acid-60c549d2d4df.png",
+            "dominantColor": "#bbb78a"
           }
         ],
         "machineHandlers": [
@@ -3922,7 +3922,7 @@
             "id": "chlorine",
             "amount": 2000,
             "displayName": "Chlorine",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/chlorine-443ab974ce5e.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/chlorine-7c865ba91d35.png",
             "dominantColor": "#256f6f"
           }
         ],
@@ -3993,7 +3993,7 @@
             "id": "hydrogen",
             "amount": 1000,
             "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
             "dominantColor": "#ff6565"
           },
           {
@@ -4001,7 +4001,7 @@
             "id": "chlorine",
             "amount": 1000,
             "displayName": "Chlorine",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/chlorine-443ab974ce5e.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/chlorine-7c865ba91d35.png",
             "dominantColor": "#256f6f"
           }
         ],
@@ -4011,7 +4011,7 @@
             "id": "hydrochloricacid_gt5u",
             "amount": 1000,
             "displayName": "Hydrochloric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-dd760cf2086c.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-849934429920.png",
             "dominantColor": "#94a29f"
           }
         ],
@@ -4107,16 +4107,18 @@
             "modId": "gregtech"
           }
         ],
-        "notes": "Exported by the GTNH calculation oracle from FurnaceRecipes.",
         "machineHandlers": [
           {
-            "machineType": "Furnace",
-            "minimumTier": "NONE",
             "id": "furnace",
             "label": "Furnace",
-            "kind": "single"
+            "kind": "single",
+            "machineType": "Furnace",
+            "minimumTier": "NONE"
           },
           {
+            "id": "electric-furnace",
+            "label": "Electric Furnace",
+            "kind": "single",
             "machineType": "Electric Furnace",
             "minimumTier": "LV",
             "maximumTier": "UMV",
@@ -4135,17 +4137,14 @@
               "UMV"
             ],
             "durationTicks": 128,
-            "eut": 4,
-            "id": "electric-furnace",
-            "label": "Electric Furnace",
-            "kind": "single"
+            "eut": 4
           },
           {
-            "machineType": "Multi Smelter",
-            "minimumTier": "NONE",
             "id": "multi-smelter",
             "label": "Multi Smelter",
             "kind": "multiblock",
+            "machineType": "Multi Smelter",
+            "minimumTier": "NONE",
             "machineConfigControls": [
               {
                 "id": "heatingCoil",
@@ -4162,14 +4161,15 @@
                       "id": "gregtech:gt.blockcasings5",
                       "amount": 1,
                       "displayName": "Cupronickel Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/cupronickel_coil_block-e24ceffe0649.png",
-                      "dominantColor": "#5f3623",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 2x",
                         "Heat capacity: 1801 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/cupronickel_coil_block-e24ceffe0649.png",
+                      "dominantColor": "#5f3623"
                     }
                   },
                   {
@@ -4181,14 +4181,15 @@
                       "id": "gregtech:gt.blockcasings5@1",
                       "amount": 1,
                       "displayName": "Kanthal Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/kanthal_coil_block-56a127698599.png",
-                      "dominantColor": "#5b6368",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 4x",
                         "Heat capacity: 2701 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/kanthal_coil_block-56a127698599.png",
+                      "dominantColor": "#5b6368"
                     }
                   },
                   {
@@ -4200,14 +4201,15 @@
                       "id": "gregtech:gt.blockcasings5@2",
                       "amount": 1,
                       "displayName": "Nichrome Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nichrome_coil_block-05fecfeb8da8.png",
-                      "dominantColor": "#5e5d70",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 8x",
                         "Heat capacity: 3601 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nichrome_coil_block-05fecfeb8da8.png",
+                      "dominantColor": "#5e5d70"
                     }
                   },
                   {
@@ -4219,14 +4221,15 @@
                       "id": "gregtech:gt.blockcasings5@3",
                       "amount": 1,
                       "displayName": "TPV-Alloy Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/tpv-alloy_coil_block-885a9c5786cc.png",
-                      "dominantColor": "#7e006b",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 16x",
                         "Heat capacity: 4501 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/tpv-alloy_coil_block-885a9c5786cc.png",
+                      "dominantColor": "#7e006b"
                     }
                   },
                   {
@@ -4238,14 +4241,15 @@
                       "id": "gregtech:gt.blockcasings5@4",
                       "amount": 1,
                       "displayName": "HSS-G Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-g_coil_block-2b83c3bf53f0.png",
-                      "dominantColor": "#424201",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 32x",
                         "Heat capacity: 5401 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-g_coil_block-2b83c3bf53f0.png",
+                      "dominantColor": "#424201"
                     }
                   },
                   {
@@ -4257,14 +4261,15 @@
                       "id": "gregtech:gt.blockcasings5@9",
                       "amount": 1,
                       "displayName": "HSS-S Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-s_coil_block-674da455f764.png",
-                      "dominantColor": "#410303",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 64x",
                         "Heat capacity: 6301 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-s_coil_block-674da455f764.png",
+                      "dominantColor": "#410303"
                     }
                   },
                   {
@@ -4276,14 +4281,15 @@
                       "id": "gregtech:gt.blockcasings5@5",
                       "amount": 1,
                       "displayName": "Naquadah Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_coil_block-b436a04cce16.png",
-                      "dominantColor": "#222222",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 128x",
                         "Heat capacity: 7201 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_coil_block-b436a04cce16.png",
+                      "dominantColor": "#222222"
                     }
                   },
                   {
@@ -4295,14 +4301,15 @@
                       "id": "gregtech:gt.blockcasings5@6",
                       "amount": 1,
                       "displayName": "Naquadah Alloy Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_alloy_coil_block-475d851b6beb.png",
-                      "dominantColor": "#262626",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 256x",
                         "Heat capacity: 8101 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_alloy_coil_block-475d851b6beb.png",
+                      "dominantColor": "#262626"
                     }
                   },
                   {
@@ -4314,14 +4321,15 @@
                       "id": "gregtech:gt.blockcasings5@10",
                       "amount": 1,
                       "displayName": "Trinium Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/trinium_coil_block-6aeb20fc4638.png",
-                      "dominantColor": "#8e8e95",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 512x",
                         "Heat capacity: 9001 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/trinium_coil_block-6aeb20fc4638.png",
+                      "dominantColor": "#8e8e95"
                     }
                   },
                   {
@@ -4333,14 +4341,15 @@
                       "id": "gregtech:gt.blockcasings5@7",
                       "amount": 1,
                       "displayName": "Electrum Flux Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fluxed_electrum_coil_block-305e26606f89.png",
-                      "dominantColor": "#9c8c38",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 1024x",
                         "Heat capacity: 9901 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fluxed_electrum_coil_block-305e26606f89.png",
+                      "dominantColor": "#9c8c38"
                     }
                   },
                   {
@@ -4352,14 +4361,15 @@
                       "id": "gregtech:gt.blockcasings5@8",
                       "amount": 1,
                       "displayName": "Awakened Draconium Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/awakened_draconium_coil_block-8be866b0fd15.png",
-                      "dominantColor": "#aa4301",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 2048x",
                         "Heat capacity: 10801 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/awakened_draconium_coil_block-8be866b0fd15.png",
+                      "dominantColor": "#aa4301"
                     }
                   },
                   {
@@ -4371,14 +4381,15 @@
                       "id": "gregtech:gt.blockcasings5@11",
                       "amount": 1,
                       "displayName": "Infinity Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/infinity_coil_block-9956f783aa9b.png",
-                      "dominantColor": "#635a5a",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 4096x",
                         "Heat capacity: 11701 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/infinity_coil_block-9956f783aa9b.png",
+                      "dominantColor": "#635a5a"
                     }
                   },
                   {
@@ -4390,14 +4401,15 @@
                       "id": "gregtech:gt.blockcasings5@12",
                       "amount": 1,
                       "displayName": "Hypogen Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hypogen_coil_block-dd89cb0a22b5.png",
-                      "dominantColor": "#863f18",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 8192x",
                         "Heat capacity: 12601 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hypogen_coil_block-dd89cb0a22b5.png",
+                      "dominantColor": "#863f18"
                     }
                   },
                   {
@@ -4409,14 +4421,15 @@
                       "id": "gregtech:gt.blockcasings5@13",
                       "amount": 1,
                       "displayName": "Eternal Coil Block",
-                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/eternal_coil_block-b878fce8ef3b.png",
-                      "dominantColor": "#061f3b",
                       "tooltip": [
                         "Heating coil tier",
                         "2x Parallels per Heating Coil Tier",
                         "Parallels: 16384x",
                         "Heat capacity: 13501 K"
-                      ]
+                      ],
+                      "consumed": false,
+                      "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/eternal_coil_block-b878fce8ef3b.png",
+                      "dominantColor": "#061f3b"
                     }
                   }
                 ]
@@ -4439,7 +4452,8 @@
                       "tooltip": [
                         "Imported from machine catalyst tooltip",
                         "Parallels: 4"
-                      ]
+                      ],
+                      "consumed": false
                     }
                   }
                 ]
@@ -4447,32 +4461,32 @@
             ]
           },
           {
-            "machineType": "High Pressure Steam Furnace",
-            "minimumTier": "NONE",
             "id": "high-pressure-steam-furnace",
             "label": "High Pressure Steam Furnace",
-            "kind": "single"
+            "kind": "single",
+            "machineType": "High Pressure Steam Furnace",
+            "minimumTier": "NONE"
           },
           {
-            "machineType": "Steam Furnace",
-            "minimumTier": "NONE",
             "id": "steam-furnace",
             "label": "Steam Furnace",
-            "kind": "single"
+            "kind": "single",
+            "machineType": "Steam Furnace",
+            "minimumTier": "NONE"
           },
           {
-            "machineType": "Helioflare Power Forge",
-            "minimumTier": "NONE",
             "id": "helioflare-power-forge",
             "label": "Helioflare Power Forge",
-            "kind": "multiblock"
+            "kind": "multiblock",
+            "machineType": "Helioflare Power Forge",
+            "minimumTier": "NONE"
           },
           {
-            "machineType": "Industrial Arc Furnace",
-            "minimumTier": "NONE",
             "id": "industrial-arc-furnace",
             "label": "Industrial Arc Furnace",
             "kind": "multiblock",
+            "machineType": "Industrial Arc Furnace",
+            "minimumTier": "NONE",
             "machineConfigControls": [
               {
                 "id": "arcElectrode",
@@ -4483,7 +4497,6 @@
                   {
                     "key": "graphite",
                     "label": "Graphite",
-                    "parallelMultiplier": 4,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_graphite",
@@ -4491,15 +4504,14 @@
                       "displayName": "Graphite",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "parallelMultiplier": 4
                   },
                   {
                     "key": "tantalum",
                     "label": "Tantalum",
-                    "durationMultiplier": 0.8333333333333334,
-                    "eutMultiplier": 1.2,
-                    "parallelMultiplier": 2,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_tantalum",
@@ -4507,15 +4519,16 @@
                       "displayName": "Tantalum",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.8333333333333334,
+                    "eutMultiplier": 1.2,
+                    "parallelMultiplier": 2
                   },
                   {
                     "key": "molybdenum",
                     "label": "Molybdenum",
-                    "durationMultiplier": 1.1111111111111112,
-                    "eutMultiplier": 0.8,
-                    "parallelMultiplier": 16,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_molybdenum",
@@ -4523,14 +4536,16 @@
                       "displayName": "Molybdenum",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 1.1111111111111112,
+                    "eutMultiplier": 0.8,
+                    "parallelMultiplier": 16
                   },
                   {
                     "key": "tungsten",
                     "label": "Tungsten",
-                    "eutMultiplier": 1.1,
-                    "parallelMultiplier": 128,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_tungsten",
@@ -4538,15 +4553,15 @@
                       "displayName": "Tungsten",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "eutMultiplier": 1.1,
+                    "parallelMultiplier": 128
                   },
                   {
                     "key": "tungstensteel",
                     "label": "Tungstensteel",
-                    "durationMultiplier": 1.25,
-                    "eutMultiplier": 1.2,
-                    "parallelMultiplier": 256,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_tungstensteel",
@@ -4554,14 +4569,16 @@
                       "displayName": "Tungstensteel",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 1.25,
+                    "eutMultiplier": 1.2,
+                    "parallelMultiplier": 256
                   },
                   {
                     "key": "graphene",
                     "label": "Graphene",
-                    "durationMultiplier": 0.4,
-                    "parallelMultiplier": 16,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_graphene",
@@ -4569,15 +4586,15 @@
                       "displayName": "Graphene",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.4,
+                    "parallelMultiplier": 16
                   },
                   {
                     "key": "ybco",
                     "label": "YBCO",
-                    "durationMultiplier": 0.8333333333333334,
-                    "eutMultiplier": 0.8,
-                    "parallelMultiplier": 8,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_ybco",
@@ -4585,15 +4602,16 @@
                       "displayName": "YBCO",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.8333333333333334,
+                    "eutMultiplier": 0.8,
+                    "parallelMultiplier": 8
                   },
                   {
                     "key": "netherite",
                     "label": "Netherite",
-                    "durationMultiplier": 0.45454545454545453,
-                    "eutMultiplier": 1.3,
-                    "parallelMultiplier": 64,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_netherite",
@@ -4601,15 +4619,16 @@
                       "displayName": "Netherite",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.45454545454545453,
+                    "eutMultiplier": 1.3,
+                    "parallelMultiplier": 64
                   },
                   {
                     "key": "tritanium",
                     "label": "Tritanium",
-                    "durationMultiplier": 0.3333333333333333,
-                    "eutMultiplier": 1.7,
-                    "parallelMultiplier": 48,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_tritanium",
@@ -4617,15 +4636,16 @@
                       "displayName": "Tritanium",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.3333333333333333,
+                    "eutMultiplier": 1.7,
+                    "parallelMultiplier": 48
                   },
                   {
                     "key": "hypogen",
                     "label": "Hypogen",
-                    "durationMultiplier": 0.15384615384615385,
-                    "eutMultiplier": 1.5,
-                    "parallelMultiplier": 256,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_hypogen",
@@ -4633,15 +4653,16 @@
                       "displayName": "Hypogen",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.15384615384615385,
+                    "eutMultiplier": 1.5,
+                    "parallelMultiplier": 256
                   },
                   {
                     "key": "neutronium_nanite",
                     "label": "Neutronium Nanite",
-                    "durationMultiplier": 0.2,
-                    "eutMultiplier": 2,
-                    "parallelMultiplier": 64,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_neutronium_nanite",
@@ -4649,15 +4670,16 @@
                       "displayName": "Neutronium Nanite",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.2,
+                    "eutMultiplier": 2,
+                    "parallelMultiplier": 64
                   },
                   {
                     "key": "transcendent_nanite",
                     "label": "Transcendent Nanite",
-                    "durationMultiplier": 0.13333333333333333,
-                    "eutMultiplier": 2,
-                    "parallelMultiplier": 512,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_transcendent_nanite",
@@ -4665,15 +4687,16 @@
                       "displayName": "Transcendent Nanite",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.13333333333333333,
+                    "eutMultiplier": 2,
+                    "parallelMultiplier": 512
                   },
                   {
                     "key": "universium_nanite",
                     "label": "Universium Nanite",
-                    "durationMultiplier": 0.1,
-                    "eutMultiplier": 2,
-                    "parallelMultiplier": 1024,
                     "resource": {
                       "kind": "item",
                       "id": "factoryflow:machine_config/arcElectrode_universium_nanite",
@@ -4681,20 +4704,24 @@
                       "displayName": "Universium Nanite",
                       "tooltip": [
                         "Stats from the GTNH wiki (not stated in the machine tooltip)"
-                      ]
-                    }
+                      ],
+                      "consumed": false
+                    },
+                    "durationMultiplier": 0.1,
+                    "eutMultiplier": 2,
+                    "parallelMultiplier": 1024
                   }
                 ]
               }
             ]
           },
           {
-            "machineType": "Steam Hearth",
-            "minimumTier": "NONE",
-            "durationTicks": 160,
             "id": "steam-hearth",
             "label": "Steam Hearth",
             "kind": "multiblock",
+            "machineType": "Steam Hearth",
+            "minimumTier": "NONE",
+            "durationTicks": 160,
             "machineConfigControls": [
               {
                 "id": "steamPressure",
@@ -4713,7 +4740,8 @@
                       "tooltip": [
                         "Steam machine build",
                         "High-Pressure Doubles Speed and Steam Usage"
-                      ]
+                      ],
+                      "consumed": false
                     }
                   },
                   {
@@ -4729,7 +4757,8 @@
                         "Steam machine build",
                         "Doubles speed and steam usage",
                         "High-Pressure Doubles Speed and Steam Usage"
-                      ]
+                      ],
+                      "consumed": false
                     }
                   }
                 ]
@@ -4752,7 +4781,8 @@
                       "tooltip": [
                         "Imported from machine catalyst tooltip",
                         "Parallels: 8"
-                      ]
+                      ],
+                      "consumed": false
                     }
                   }
                 ]
@@ -4760,11 +4790,12 @@
             ]
           }
         ],
+        "notes": "Exported by the GTNH calculation oracle from FurnaceRecipes.",
         "source": {
           "datasetVersionId": "stable-2.9.2",
           "recipeMap": "Furnace",
           "exporter": "gtnh-oracle",
-          "rawRecipeId": "8ba4cbb0d97081e7"
+          "rawRecipeId": "7b7d60f38e008a5d"
         }
       },
       {
@@ -4792,7 +4823,7 @@
             "id": "nitrogen",
             "amount": 1000,
             "displayName": "Nitrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitrogen-e19841ba5179.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nitrogen-0bbba4e9eaf4.png",
             "dominantColor": "#bb0000"
           },
           {
@@ -4800,7 +4831,7 @@
             "id": "hydrogen",
             "amount": 3000,
             "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
             "dominantColor": "#ff6565"
           }
         ],
@@ -4810,8 +4841,8 @@
             "id": "ammonia",
             "amount": 1000,
             "displayName": "Ammonia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-ccadcec0b30b.png",
-            "dominantColor": "#afafaf"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-f5ded482c7a7.png",
+            "dominantColor": "#aeaeae"
           }
         ],
         "machineHandlers": [
@@ -4902,8 +4933,8 @@
             "id": "aqua regia",
             "amount": 18000,
             "displayName": "Aqua Regia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/aqua_regia-1c3ad60809dc.png",
-            "dominantColor": "#cf9029"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/aqua_regia-14866a0aa159.png",
+            "dominantColor": "#cf8f29"
           }
         },
         "enabled": true,
@@ -4928,15 +4959,15 @@
             "id": "platinum concentrate",
             "amount": 36000,
             "displayName": "Platinum Concentrate",
-            "iconPath": "/datasets/gtnh/local-2.9.0-rc-2/textures/rendered/platinum_concentrate-60e83622d004.png",
-            "dominantColor": "#cfcfa3"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/platinum_concentrate-2cb4504df744.png",
+            "dominantColor": "#cfcfa2"
           },
           "2": {
             "kind": "fluid",
             "id": "ammonium chloride",
             "amount": 3600,
             "displayName": "Ammonium Chloride",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonium_chloride-17de67f6d1f2.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonium_chloride-83143b482c73.png",
             "dominantColor": "#cfcfcf"
           }
         },
@@ -4963,7 +4994,7 @@
             "id": "bartworks:gt.bwmetagenerateddust@46",
             "amount": 1,
             "displayName": "Refined Platinum Salt Dust",
-            "iconPath": "/datasets/gtnh/local-2.9.0-rc-2/textures/rendered/refined_platinum_salt_dust-c845ac1b13d0.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/refined_platinum_salt_dust-c845ac1b13d0.png",
             "dominantColor": "#c4c499",
             "modId": "bartworks"
           }
@@ -4990,7 +5021,7 @@
             "id": "bartworks:gt.bwmetagenerateddust@51",
             "amount": 4,
             "displayName": "Reprecipitated Platinum Dust",
-            "iconPath": "/datasets/gtnh/local-2.9.0-rc-2/textures/rendered/reprecipitated_platinum_dust-3148766895dd.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/reprecipitated_platinum_dust-3148766895dd.png",
             "dominantColor": "#c4c499",
             "modId": "bartworks"
           }
@@ -5017,7 +5048,7 @@
             "id": "hydrochloricacid_gt5u",
             "amount": 1000,
             "displayName": "Hydrochloric Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-dd760cf2086c.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrochloric_acid-849934429920.png",
             "dominantColor": "#94a29f"
           }
         },

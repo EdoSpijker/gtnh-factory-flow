@@ -4,8 +4,8 @@
     "id": "6fa51052-730a-4e44-ad70-14e9f361984d",
     "name": "Sugarcane Hydrogen",
     "createdAt": "2026-12-04T14:02:22.564Z",
-    "updatedAt": "2026-12-04T14:48:12.828Z",
-    "metaUpdatedAt": "2026-12-04T14:48:12.828Z"
+    "updatedAt": "2026-12-05T06:38:41.625Z",
+    "metaUpdatedAt": "2026-12-05T06:38:41.625Z"
   },
   "plan": {
     "schemaVersion": 1,
@@ -530,7 +530,7 @@
             "id": "water",
             "amount": 1500,
             "displayName": "Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
             "dominantColor": "#324af4"
           }
         ],
@@ -540,7 +540,7 @@
             "id": "fermentedbiomass",
             "amount": 1500,
             "displayName": "Fermented Biomass",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-92f08b1dd0bb.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-9d52e06399df.png",
             "dominantColor": "#374500"
           }
         ],
@@ -910,7 +910,7 @@
             "id": "fermentedbiomass",
             "amount": 1000,
             "displayName": "Fermented Biomass",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-92f08b1dd0bb.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-9d52e06399df.png",
             "dominantColor": "#374500"
           }
         ],
@@ -929,7 +929,7 @@
             "id": "aceticacid",
             "amount": 25,
             "displayName": "Acetic Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/acetic_acid-8e055201560f.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/acetic_acid-e40a90a81b99.png",
             "dominantColor": "#a19281"
           },
           {
@@ -937,7 +937,7 @@
             "id": "water",
             "amount": 375,
             "displayName": "Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
             "dominantColor": "#324af4"
           },
           {
@@ -945,7 +945,7 @@
             "id": "bioethanol",
             "amount": 150,
             "displayName": "Ethanol",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-0395ca532614.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-a26a44b1c856.png",
             "dominantColor": "#ff6e00"
           },
           {
@@ -953,7 +953,7 @@
             "id": "methanol",
             "amount": 150,
             "displayName": "Methanol",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methanol-c0ca87556247.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methanol-e10fbba29f20.png",
             "dominantColor": "#8a6e00"
           },
           {
@@ -961,15 +961,15 @@
             "id": "ammonia",
             "amount": 100,
             "displayName": "Ammonia",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-ccadcec0b30b.png",
-            "dominantColor": "#afafaf"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-f5ded482c7a7.png",
+            "dominantColor": "#aeaeae"
           },
           {
             "kind": "fluid",
             "id": "carbondioxide",
             "amount": 400,
             "displayName": "Carbon Dioxide",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-370a32160179.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-b1441a0ac2b0.png",
             "dominantColor": "#595959"
           },
           {
@@ -977,8 +977,8 @@
             "id": "methane",
             "amount": 600,
             "displayName": "Methane",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methane-8d59733b0991.png",
-            "dominantColor": "#777400"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methane-491626aacf3c.png",
+            "dominantColor": "#767400"
           }
         ],
         "machineHandlers": [
@@ -1102,16 +1102,16 @@
             "id": "methane",
             "amount": 5000,
             "displayName": "Methane",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methane-8d59733b0991.png",
-            "dominantColor": "#777400"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methane-491626aacf3c.png",
+            "dominantColor": "#767400"
           },
           {
             "kind": "fluid",
             "id": "ic2distilledwater",
             "amount": 10000,
             "displayName": "Distilled Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/distilled_water-c28237774238.png",
-            "dominantColor": "#4151f5"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/distilled_water-d03bbe7c652a.png",
+            "dominantColor": "#465bf5"
           }
         ],
         "outputs": [
@@ -1120,7 +1120,7 @@
             "id": "carbondioxide",
             "amount": 5000,
             "displayName": "Carbon Dioxide",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-370a32160179.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dioxide-b1441a0ac2b0.png",
             "dominantColor": "#595959"
           },
           {
@@ -1128,7 +1128,7 @@
             "id": "hydrogen",
             "amount": 40000,
             "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
             "dominantColor": "#ff6565"
           }
         ],
@@ -1355,7 +1355,7 @@
             "id": "water",
             "amount": 1000,
             "displayName": "Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
             "dominantColor": "#324af4"
           }
         ],
@@ -1365,8 +1365,8 @@
             "id": "ic2distilledwater",
             "amount": 1000,
             "displayName": "Distilled Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/distilled_water-c28237774238.png",
-            "dominantColor": "#4151f5"
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/distilled_water-d03bbe7c652a.png",
+            "dominantColor": "#465bf5"
           }
         ],
         "machineHandlers": [
@@ -1589,7 +1589,7 @@
             "id": "methanol",
             "amount": 1000,
             "displayName": "Methanol",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methanol-c0ca87556247.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/methanol-e10fbba29f20.png",
             "dominantColor": "#8a6e00"
           }
         ],
@@ -1617,7 +1617,7 @@
             "id": "hydrogen",
             "amount": 4000,
             "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
             "dominantColor": "#ff6565"
           }
         ],
@@ -1687,7 +1687,7 @@
             "id": "aceticacid",
             "amount": 1000,
             "displayName": "Acetic Acid",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/acetic_acid-8e055201560f.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/acetic_acid-e40a90a81b99.png",
             "dominantColor": "#a19281"
           }
         ],
@@ -1715,7 +1715,7 @@
             "id": "hydrogen",
             "amount": 4000,
             "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
             "dominantColor": "#ff6565"
           }
         ],
@@ -1785,7 +1785,7 @@
             "id": "bioethanol",
             "amount": 1000,
             "displayName": "Ethanol",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-0395ca532614.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-a26a44b1c856.png",
             "dominantColor": "#ff6e00"
           }
         ],
@@ -1910,7 +1910,7 @@
             "id": "oxygen",
             "amount": 1000,
             "displayName": "Oxygen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-db4ce49a39d6.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-7d05b1d0b0a5.png",
             "dominantColor": "#00799e"
           }
         ],
@@ -2024,7 +2024,7 @@
             "id": "hydrogen",
             "amount": 1000,
             "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-c77805a4cf6b.png",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
             "dominantColor": "#ff6565"
           }
         ],
@@ -2154,12 +2154,12 @@
         "hatchVoltageTier": "HV",
         "hatchAmps": 1,
         "powerInputMode": "amps",
+        "coilTier": "nichrome",
         "enabled": true,
         "position": {
           "x": 1320,
           "y": 0
-        },
-        "coilTier": "nichrome"
+        }
       },
       {
         "id": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",

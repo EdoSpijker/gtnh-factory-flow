@@ -1129,6 +1129,34 @@ describe("factory resource links", () => {
     expect(after.recipes.find((recipe) => recipe.id === rekeyed.id)?.machineHandlers?.[0]?.maximumTier).toBe("HV");
   });
 
+  it("gives a node's input picks the refreshed recipe's icons", () => {
+    const before = useFactoryStore.getState().project;
+    const stored = before.recipes.find((recipe) => recipe.inputs.length > 0)!;
+    const node = before.nodes.find((entry) => entry.recipeId === stored.id)!;
+    const input = stored.inputs[0]!;
+    const oldFace = "/datasets/gtnh/local-2.9.0-rc-2/textures/rendered/pick-old.png";
+    const newFace = "/datasets/gtnh/stable-2.9.2/textures/rendered/pick-new.png";
+    const otherPick = { kind: input.kind, id: "not-in-the-slot", amount: 1, iconPath: oldFace };
+    useFactoryStore.getState().setProject({
+      ...before,
+      nodes: before.nodes.map((entry) =>
+        entry.id === node.id
+          ? { ...entry, recipeInputOverrides: { "0": { ...input, iconPath: oldFace }, "9": otherPick } }
+          : entry,
+      ),
+    });
+    const refreshed = {
+      ...stored,
+      inputs: stored.inputs.map((slot, index) => (index === 0 ? { ...slot, iconPath: newFace } : slot)),
+    };
+    useFactoryStore.getState().refreshProjectRecipes([refreshed]);
+    const overrides = useFactoryStore.getState().project.nodes.find((entry) => entry.id === node.id)
+      ?.recipeInputOverrides;
+    expect(overrides?.["0"]).toMatchObject({ id: input.id, amount: input.amount, iconPath: newFace });
+    // A pick the refreshed slot does not name keeps the face it has.
+    expect(overrides?.["9"]).toEqual(otherPick);
+  });
+
   it("keeps the machine a game recipe names when the dataset's body lacks it", () => {
     const before = useFactoryStore.getState().project;
     const original = before.recipes.find((recipe) => recipe.id === "item-recipe") ?? before.recipes[0]!;

@@ -1374,10 +1374,10 @@ export const useFactoryStore = create<FactoryStore>(withViewerGuard((set, get, w
           const validMachineHandlerIds = new Set(
             (refreshedRecipe.machineHandlers ?? []).map((handler) => handler.id),
           );
-          const nextRecipeInputOverrides = {
-            ...contextualInputOverrides,
-            ...node.recipeInputOverrides,
-          };
+          const nextRecipeInputOverrides = refreshInputOverrideFaces(
+            { ...contextualInputOverrides, ...node.recipeInputOverrides },
+            refreshedRecipe,
+          );
           // A shared machine's extra recipes follow a migration by id too.
           const extraRecipes = node.extraRecipes?.map((extra) => {
             const refreshedExtra = refreshedFor(extra.recipeId);
@@ -5737,6 +5737,46 @@ function buildRecipeInputOverridesFromContextualRecipeInputs(
   });
 
   return overrides;
+}
+
+/**
+ * A node's input picks carry their own copy of the item's face, saved with the
+ * dataset the plan was made on. Icon paths name that dataset's folder
+ * (`/datasets/gtnh/<id>/...`) and its content-hashed file, so a plan from an
+ * older or differently built dataset draws missing icons. The refreshed recipe
+ * has the current face: take it from the slot, or from the slot's alternative,
+ * with the same resource.
+ */
+function refreshInputOverrideFaces(
+  overrides: NonNullable<FactoryNode["recipeInputOverrides"]>,
+  recipe: Recipe,
+): NonNullable<FactoryNode["recipeInputOverrides"]> {
+  let changed = false;
+  const next: NonNullable<FactoryNode["recipeInputOverrides"]> = {};
+  for (const [key, override] of Object.entries(overrides)) {
+    const slot = recipe.inputs[Number(key)];
+    const face = slot
+      ? [slot, ...(slot.alternatives ?? [])].find(
+          (candidate) => candidate.kind === override.kind && candidate.id === override.id,
+        )
+      : undefined;
+    if (
+      !face ||
+      (!face.iconPath && !face.iconAtlas) ||
+      (face.iconPath === override.iconPath && face.iconAtlas === override.iconAtlas)
+    ) {
+      next[key] = override;
+      continue;
+    }
+    changed = true;
+    next[key] = {
+      ...override,
+      iconPath: face.iconPath,
+      iconAtlas: face.iconAtlas,
+      dominantColor: face.dominantColor ?? override.dominantColor,
+    };
+  }
+  return changed ? next : overrides;
 }
 
 function isContextualRecipeInput(

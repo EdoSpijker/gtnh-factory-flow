@@ -4,8 +4,8 @@
     "id": "6fa51052-730a-4e44-ad70-14e9f361984d",
     "name": "Sugarcane Hydrogen",
     "createdAt": "2026-12-04T14:02:22.564Z",
-    "updatedAt": "2026-12-05T06:38:41.625Z",
-    "metaUpdatedAt": "2026-12-05T06:38:41.625Z"
+    "updatedAt": "2026-12-07T18:27:43.205Z",
+    "metaUpdatedAt": "2026-12-07T18:27:43.205Z"
   },
   "plan": {
     "schemaVersion": 1,
@@ -493,405 +493,6 @@
         },
         "metadata": {
           "recipeMapId": "gt.recipe.macerator",
-          "specialValue": 0
-        }
-      },
-      {
-        "id": "oracle:stable-2.9.2:gregtech:gt-recipe-pyro:6926510eca4c5bc4",
-        "name": "Pyrolyse Oven: Fermented Biomass",
-        "kind": "gregtech_machine",
-        "category": "gregtech",
-        "machineType": "Pyrolyse Oven",
-        "minimumTier": "LV",
-        "durationTicks": 200,
-        "eut": 10,
-        "inputs": [
-          {
-            "kind": "item",
-            "id": "gregtech:gt.metaitem.02@32021",
-            "amount": 1,
-            "displayName": "Bio Chaff",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/bio_chaff-0dc40785fb37.png",
-            "dominantColor": "#409022",
-            "modId": "gregtech"
-          },
-          {
-            "kind": "item",
-            "id": "gregtech:gt.integrated_circuit@2",
-            "amount": 1,
-            "displayName": "Programmed Circuit 2",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/programmed_circuit_2-b4365d052539.png",
-            "dominantColor": "#9ca18b",
-            "modId": "gregtech",
-            "consumed": false
-          },
-          {
-            "kind": "fluid",
-            "id": "water",
-            "amount": 1500,
-            "displayName": "Water",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
-            "dominantColor": "#324af4"
-          }
-        ],
-        "outputs": [
-          {
-            "kind": "fluid",
-            "id": "fermentedbiomass",
-            "amount": 1500,
-            "displayName": "Fermented Biomass",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-9d52e06399df.png",
-            "dominantColor": "#374500"
-          }
-        ],
-        "machineConfigControls": [
-          {
-            "id": "heatingCoil",
-            "label": "Heating Coil",
-            "minimumKey": "cupronickel",
-            "defaultKey": "cupronickel",
-            "tiers": [
-              {
-                "key": "cupronickel",
-                "label": "Cupronickel",
-                "durationMultiplier": 2,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5",
-                  "amount": 1,
-                  "displayName": "Cupronickel Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 1.5x",
-                    "Heat capacity: 1801 K",
-                    "Duration multiplier: 2x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/cupronickel_coil_block-e24ceffe0649.png",
-                  "dominantColor": "#5f3623"
-                },
-                "heat": 1801
-              },
-              {
-                "key": "kanthal",
-                "label": "Kanthal",
-                "durationMultiplier": 1,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@1",
-                  "amount": 1,
-                  "displayName": "Kanthal Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 2x",
-                    "Heat capacity: 2701 K",
-                    "Duration multiplier: 1x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/kanthal_coil_block-56a127698599.png",
-                  "dominantColor": "#5b6368"
-                },
-                "heat": 2701
-              },
-              {
-                "key": "nichrome",
-                "label": "Nichrome",
-                "durationMultiplier": 0.6666666666666666,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@2",
-                  "amount": 1,
-                  "displayName": "Nichrome Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 2.5x",
-                    "Heat capacity: 3601 K",
-                    "Duration multiplier: 0.667x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nichrome_coil_block-05fecfeb8da8.png",
-                  "dominantColor": "#5e5d70"
-                },
-                "heat": 3601
-              },
-              {
-                "key": "tpv",
-                "label": "TPV-Alloy",
-                "durationMultiplier": 0.5,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@3",
-                  "amount": 1,
-                  "displayName": "TPV-Alloy Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 3x",
-                    "Heat capacity: 4501 K",
-                    "Duration multiplier: 0.5x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/tpv-alloy_coil_block-885a9c5786cc.png",
-                  "dominantColor": "#7e006b"
-                },
-                "heat": 4501
-              },
-              {
-                "key": "hss_g",
-                "label": "HSS-G",
-                "durationMultiplier": 0.4,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@4",
-                  "amount": 1,
-                  "displayName": "HSS-G Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 3.5x",
-                    "Heat capacity: 5401 K",
-                    "Duration multiplier: 0.4x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-g_coil_block-2b83c3bf53f0.png",
-                  "dominantColor": "#424201"
-                },
-                "heat": 5401
-              },
-              {
-                "key": "hss_s",
-                "label": "HSS-S",
-                "durationMultiplier": 0.3333333333333333,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@9",
-                  "amount": 1,
-                  "displayName": "HSS-S Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 4x",
-                    "Heat capacity: 6301 K",
-                    "Duration multiplier: 0.333x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-s_coil_block-674da455f764.png",
-                  "dominantColor": "#410303"
-                },
-                "heat": 6301
-              },
-              {
-                "key": "naquadah",
-                "label": "Naquadah",
-                "durationMultiplier": 0.2857142857142857,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@5",
-                  "amount": 1,
-                  "displayName": "Naquadah Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 4.5x",
-                    "Heat capacity: 7201 K",
-                    "Duration multiplier: 0.286x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_coil_block-b436a04cce16.png",
-                  "dominantColor": "#222222"
-                },
-                "heat": 7201
-              },
-              {
-                "key": "naquadah_alloy",
-                "label": "Naquadah Alloy",
-                "durationMultiplier": 0.25,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@6",
-                  "amount": 1,
-                  "displayName": "Naquadah Alloy Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 5x",
-                    "Heat capacity: 8101 K",
-                    "Duration multiplier: 0.25x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_alloy_coil_block-475d851b6beb.png",
-                  "dominantColor": "#262626"
-                },
-                "heat": 8101
-              },
-              {
-                "key": "trinium",
-                "label": "Trinium",
-                "durationMultiplier": 0.2222222222222222,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@10",
-                  "amount": 1,
-                  "displayName": "Trinium Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 5.5x",
-                    "Heat capacity: 9001 K",
-                    "Duration multiplier: 0.222x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/trinium_coil_block-6aeb20fc4638.png",
-                  "dominantColor": "#8e8e95"
-                },
-                "heat": 9001
-              },
-              {
-                "key": "electrum_flux",
-                "label": "Electrum Flux",
-                "durationMultiplier": 0.2,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@7",
-                  "amount": 1,
-                  "displayName": "Electrum Flux Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 6x",
-                    "Heat capacity: 9901 K",
-                    "Duration multiplier: 0.2x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fluxed_electrum_coil_block-305e26606f89.png",
-                  "dominantColor": "#9c8c38"
-                },
-                "heat": 9901
-              },
-              {
-                "key": "awakened_draconium",
-                "label": "Awakened Draconium",
-                "durationMultiplier": 0.18181818181818182,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@8",
-                  "amount": 1,
-                  "displayName": "Awakened Draconium Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 6.5x",
-                    "Heat capacity: 10801 K",
-                    "Duration multiplier: 0.182x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/awakened_draconium_coil_block-8be866b0fd15.png",
-                  "dominantColor": "#aa4301"
-                },
-                "heat": 10801
-              },
-              {
-                "key": "infinity",
-                "label": "Infinity",
-                "durationMultiplier": 0.16666666666666666,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@11",
-                  "amount": 1,
-                  "displayName": "Infinity Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 7x",
-                    "Heat capacity: 11701 K",
-                    "Duration multiplier: 0.167x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/infinity_coil_block-9956f783aa9b.png",
-                  "dominantColor": "#635a5a"
-                },
-                "heat": 11701
-              },
-              {
-                "key": "hypogen",
-                "label": "Hypogen",
-                "durationMultiplier": 0.15384615384615385,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@12",
-                  "amount": 1,
-                  "displayName": "Hypogen Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 7.5x",
-                    "Heat capacity: 12601 K",
-                    "Duration multiplier: 0.154x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hypogen_coil_block-dd89cb0a22b5.png",
-                  "dominantColor": "#863f18"
-                },
-                "heat": 12601
-              },
-              {
-                "key": "eternal",
-                "label": "Eternal",
-                "durationMultiplier": 0.14285714285714285,
-                "resource": {
-                  "kind": "item",
-                  "id": "gregtech:gt.blockcasings5@13",
-                  "amount": 1,
-                  "displayName": "Eternal Coil Block",
-                  "tooltip": [
-                    "Heating coil tier",
-                    "+50% Speed per Coil Tier",
-                    "Speed: 8x",
-                    "Heat capacity: 13501 K",
-                    "Duration multiplier: 0.143x",
-                    "EU/t is not affected by coil tier"
-                  ],
-                  "consumed": false,
-                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/eternal_coil_block-b878fce8ef3b.png",
-                  "dominantColor": "#061f3b"
-                },
-                "heat": 13501
-              }
-            ]
-          }
-        ],
-        "programmedCircuit": "2",
-        "specialValue": 0,
-        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
-        "source": {
-          "datasetVersionId": "stable-2.9.2",
-          "recipeMap": "Pyrolyse Oven",
-          "exporter": "gtnh-oracle",
-          "rawRecipeId": "gt.recipe.pyro:6926510eca4c5bc4"
-        },
-        "nei": {
-          "additionalInfo": [
-            "Special value: 0"
-          ]
-        },
-        "metadata": {
-          "recipeMapId": "gt.recipe.pyro",
           "specialValue": 0
         }
       },
@@ -1990,50 +1591,70 @@
         }
       },
       {
-        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:3f3f7ebd8239e893",
-        "name": "Canner: Empty Cell",
+        "id": "oracle:stable-2.9.2:gregtech:gt-recipe-chemicalbath:bf2226492d0f1623",
+        "name": "Chemical Bath: Mulch",
         "kind": "gregtech_machine",
         "category": "gregtech",
-        "machineType": "Canner",
-        "minimumTier": "ULV",
-        "durationTicks": 16,
-        "eut": 1,
+        "machineType": "Chemical Bath",
+        "minimumTier": "LV",
+        "durationTicks": 500,
+        "eut": 30,
         "inputs": [
           {
             "kind": "item",
-            "id": "gregtech:gt.metaitem.01@30001",
+            "id": "gregtech:gt.metaitem.02@32021",
             "amount": 1,
-            "displayName": "Hydrogen Cell",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen_cell-4f848ba8c21b.png",
-            "dominantColor": "#968d8d",
+            "displayName": "Bio Chaff",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/bio_chaff-0dc40785fb37.png",
+            "dominantColor": "#409022",
             "modId": "gregtech"
+          },
+          {
+            "kind": "fluid",
+            "id": "water",
+            "amount": 750,
+            "displayName": "Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
+            "dominantColor": "#324af4"
           }
         ],
         "outputs": [
           {
             "kind": "item",
-            "id": "ic2:itemcellempty",
-            "amount": 1,
-            "displayName": "Empty Cell",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/empty_cell-6a4c68f756c7.png",
-            "dominantColor": "#808080",
-            "modId": "IC2"
+            "id": "forestry:mulch",
+            "amount": 8,
+            "displayName": "Mulch",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/mulch-d4854d5600e7.png",
+            "dominantColor": "#2d1a07",
+            "modId": "Forestry"
           },
           {
-            "kind": "fluid",
-            "id": "hydrogen",
-            "amount": 1000,
-            "displayName": "Hydrogen",
-            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hydrogen-ce3b9eddd70c.png",
-            "dominantColor": "#ff6565"
+            "kind": "item",
+            "id": "forestry:mulch",
+            "amount": 4,
+            "displayName": "Mulch",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/mulch-d4854d5600e7.png",
+            "dominantColor": "#2d1a07",
+            "modId": "Forestry",
+            "chance": 0.33
+          },
+          {
+            "kind": "item",
+            "id": "forestry:mulch",
+            "amount": 4,
+            "displayName": "Mulch",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/mulch-d4854d5600e7.png",
+            "dominantColor": "#2d1a07",
+            "modId": "Forestry",
+            "chance": 0.2
           }
         ],
         "machineHandlers": [
           {
-            "id": "canning-machine",
-            "label": "Canning Machine",
+            "id": "chemical-bath",
+            "label": "Chemical Bath",
             "kind": "single",
-            "machineType": "Canning Machine",
+            "machineType": "Chemical Bath",
             "minimumTier": "LV",
             "maximumTier": "UMV",
             "availableTiers": [
@@ -2052,28 +1673,28 @@
             ]
           },
           {
-            "id": "turbocan-pro",
-            "label": "TurboCan Pro",
+            "id": "industrial-chemical-bath",
+            "label": "Industrial Chemical Bath",
             "kind": "multiblock",
-            "machineType": "TurboCan Pro",
-            "minimumTier": "ULV",
-            "durationTicks": 8,
+            "machineType": "Industrial Chemical Bath",
+            "minimumTier": "LV",
+            "durationTicks": 100,
             "machineConfigControls": [
               {
                 "id": "voltageParallel",
                 "label": "Parallels per Tier",
-                "minimumKey": "per-tier-8",
-                "defaultKey": "per-tier-8",
+                "minimumKey": "per-tier-4",
+                "defaultKey": "per-tier-4",
                 "tiers": [
                   {
-                    "key": "per-tier-8",
-                    "label": "8 per Voltage Tier",
-                    "parallelPerVoltageTier": 8,
+                    "key": "per-tier-4",
+                    "label": "4 per Voltage Tier",
+                    "parallelPerVoltageTier": 4,
                     "resource": {
                       "kind": "item",
-                      "id": "factoryflow:machine_config/per_tier_8",
+                      "id": "factoryflow:machine_config/per_tier_4",
                       "amount": 1,
-                      "displayName": "8 Parallels per Voltage Tier",
+                      "displayName": "4 Parallels per Voltage Tier",
                       "tooltip": [
                         "Imported from machine catalyst tooltip"
                       ],
@@ -2089,9 +1710,9 @@
         "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
         "source": {
           "datasetVersionId": "stable-2.9.2",
-          "recipeMap": "Canner",
+          "recipeMap": "Chemical Bath",
           "exporter": "gtnh-oracle",
-          "rawRecipeId": "gt.recipe.canner:3f3f7ebd8239e893"
+          "rawRecipeId": "gt.recipe.chemicalbath:bf2226492d0f1623"
         },
         "nei": {
           "additionalInfo": [
@@ -2099,7 +1720,1035 @@
           ]
         },
         "metadata": {
-          "recipeMapId": "gt.recipe.canner",
+          "recipeMapId": "gt.recipe.chemicalbath",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-pyro:46c595e9947a4c58",
+        "name": "Pyrolyse Oven: Biomass",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Pyrolyse Oven",
+        "minimumTier": "LV",
+        "durationTicks": 900,
+        "eut": 10,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "forestry:mulch",
+            "amount": 32,
+            "displayName": "Mulch",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/mulch-d4854d5600e7.png",
+            "dominantColor": "#2d1a07",
+            "modId": "Forestry"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.integrated_circuit@1",
+            "amount": 1,
+            "displayName": "Programmed Circuit 1",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/programmed_circuit_1-2742d10d1001.png",
+            "dominantColor": "#9fa58e",
+            "modId": "gregtech",
+            "consumed": false
+          },
+          {
+            "kind": "fluid",
+            "id": "water",
+            "amount": 4000,
+            "displayName": "Water",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-ccb6dd3e713f.png",
+            "dominantColor": "#324af4"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "fluid",
+            "id": "biomass",
+            "amount": 5000,
+            "displayName": "Biomass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/biomass-72cfd2d890ce.png",
+            "dominantColor": "#648529"
+          }
+        ],
+        "machineConfigControls": [
+          {
+            "id": "heatingCoil",
+            "label": "Heating Coil",
+            "minimumKey": "cupronickel",
+            "defaultKey": "cupronickel",
+            "tiers": [
+              {
+                "key": "cupronickel",
+                "label": "Cupronickel",
+                "durationMultiplier": 2,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5",
+                  "amount": 1,
+                  "displayName": "Cupronickel Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 1.5x",
+                    "Heat capacity: 1801 K",
+                    "Duration multiplier: 2x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/cupronickel_coil_block-e24ceffe0649.png",
+                  "dominantColor": "#5f3623"
+                },
+                "heat": 1801
+              },
+              {
+                "key": "kanthal",
+                "label": "Kanthal",
+                "durationMultiplier": 1,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@1",
+                  "amount": 1,
+                  "displayName": "Kanthal Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 2x",
+                    "Heat capacity: 2701 K",
+                    "Duration multiplier: 1x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/kanthal_coil_block-56a127698599.png",
+                  "dominantColor": "#5b6368"
+                },
+                "heat": 2701
+              },
+              {
+                "key": "nichrome",
+                "label": "Nichrome",
+                "durationMultiplier": 0.6666666666666666,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@2",
+                  "amount": 1,
+                  "displayName": "Nichrome Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 2.5x",
+                    "Heat capacity: 3601 K",
+                    "Duration multiplier: 0.667x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nichrome_coil_block-05fecfeb8da8.png",
+                  "dominantColor": "#5e5d70"
+                },
+                "heat": 3601
+              },
+              {
+                "key": "tpv",
+                "label": "TPV-Alloy",
+                "durationMultiplier": 0.5,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@3",
+                  "amount": 1,
+                  "displayName": "TPV-Alloy Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 3x",
+                    "Heat capacity: 4501 K",
+                    "Duration multiplier: 0.5x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/tpv-alloy_coil_block-885a9c5786cc.png",
+                  "dominantColor": "#7e006b"
+                },
+                "heat": 4501
+              },
+              {
+                "key": "hss_g",
+                "label": "HSS-G",
+                "durationMultiplier": 0.4,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@4",
+                  "amount": 1,
+                  "displayName": "HSS-G Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 3.5x",
+                    "Heat capacity: 5401 K",
+                    "Duration multiplier: 0.4x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-g_coil_block-2b83c3bf53f0.png",
+                  "dominantColor": "#424201"
+                },
+                "heat": 5401
+              },
+              {
+                "key": "hss_s",
+                "label": "HSS-S",
+                "durationMultiplier": 0.3333333333333333,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@9",
+                  "amount": 1,
+                  "displayName": "HSS-S Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 4x",
+                    "Heat capacity: 6301 K",
+                    "Duration multiplier: 0.333x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-s_coil_block-674da455f764.png",
+                  "dominantColor": "#410303"
+                },
+                "heat": 6301
+              },
+              {
+                "key": "naquadah",
+                "label": "Naquadah",
+                "durationMultiplier": 0.2857142857142857,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@5",
+                  "amount": 1,
+                  "displayName": "Naquadah Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 4.5x",
+                    "Heat capacity: 7201 K",
+                    "Duration multiplier: 0.286x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_coil_block-b436a04cce16.png",
+                  "dominantColor": "#222222"
+                },
+                "heat": 7201
+              },
+              {
+                "key": "naquadah_alloy",
+                "label": "Naquadah Alloy",
+                "durationMultiplier": 0.25,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@6",
+                  "amount": 1,
+                  "displayName": "Naquadah Alloy Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 5x",
+                    "Heat capacity: 8101 K",
+                    "Duration multiplier: 0.25x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_alloy_coil_block-475d851b6beb.png",
+                  "dominantColor": "#262626"
+                },
+                "heat": 8101
+              },
+              {
+                "key": "trinium",
+                "label": "Trinium",
+                "durationMultiplier": 0.2222222222222222,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@10",
+                  "amount": 1,
+                  "displayName": "Trinium Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 5.5x",
+                    "Heat capacity: 9001 K",
+                    "Duration multiplier: 0.222x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/trinium_coil_block-6aeb20fc4638.png",
+                  "dominantColor": "#8e8e95"
+                },
+                "heat": 9001
+              },
+              {
+                "key": "electrum_flux",
+                "label": "Electrum Flux",
+                "durationMultiplier": 0.2,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@7",
+                  "amount": 1,
+                  "displayName": "Electrum Flux Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 6x",
+                    "Heat capacity: 9901 K",
+                    "Duration multiplier: 0.2x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fluxed_electrum_coil_block-305e26606f89.png",
+                  "dominantColor": "#9c8c38"
+                },
+                "heat": 9901
+              },
+              {
+                "key": "awakened_draconium",
+                "label": "Awakened Draconium",
+                "durationMultiplier": 0.18181818181818182,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@8",
+                  "amount": 1,
+                  "displayName": "Awakened Draconium Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 6.5x",
+                    "Heat capacity: 10801 K",
+                    "Duration multiplier: 0.182x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/awakened_draconium_coil_block-8be866b0fd15.png",
+                  "dominantColor": "#aa4301"
+                },
+                "heat": 10801
+              },
+              {
+                "key": "infinity",
+                "label": "Infinity",
+                "durationMultiplier": 0.16666666666666666,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@11",
+                  "amount": 1,
+                  "displayName": "Infinity Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 7x",
+                    "Heat capacity: 11701 K",
+                    "Duration multiplier: 0.167x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/infinity_coil_block-9956f783aa9b.png",
+                  "dominantColor": "#635a5a"
+                },
+                "heat": 11701
+              },
+              {
+                "key": "hypogen",
+                "label": "Hypogen",
+                "durationMultiplier": 0.15384615384615385,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@12",
+                  "amount": 1,
+                  "displayName": "Hypogen Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 7.5x",
+                    "Heat capacity: 12601 K",
+                    "Duration multiplier: 0.154x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hypogen_coil_block-dd89cb0a22b5.png",
+                  "dominantColor": "#863f18"
+                },
+                "heat": 12601
+              },
+              {
+                "key": "eternal",
+                "label": "Eternal",
+                "durationMultiplier": 0.14285714285714285,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@13",
+                  "amount": 1,
+                  "displayName": "Eternal Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 8x",
+                    "Heat capacity: 13501 K",
+                    "Duration multiplier: 0.143x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/eternal_coil_block-b878fce8ef3b.png",
+                  "dominantColor": "#061f3b"
+                },
+                "heat": 13501
+              }
+            ]
+          }
+        ],
+        "programmedCircuit": "1",
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Pyrolyse Oven",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.pyro:46c595e9947a4c58"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.pyro",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-pyro:ad99a38df8040b6f",
+        "name": "Pyrolyse Oven: Fermented Biomass",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Pyrolyse Oven",
+        "minimumTier": "LV",
+        "durationTicks": 100,
+        "eut": 10,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.integrated_circuit@2",
+            "amount": 1,
+            "displayName": "Programmed Circuit 2",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/programmed_circuit_2-b4365d052539.png",
+            "dominantColor": "#9ca18b",
+            "modId": "gregtech",
+            "consumed": false
+          },
+          {
+            "kind": "fluid",
+            "id": "biomass",
+            "amount": 1000,
+            "displayName": "Biomass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/biomass-72cfd2d890ce.png",
+            "dominantColor": "#648529"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "fluid",
+            "id": "fermentedbiomass",
+            "amount": 1000,
+            "displayName": "Fermented Biomass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fermented_biomass-9d52e06399df.png",
+            "dominantColor": "#374500"
+          }
+        ],
+        "machineConfigControls": [
+          {
+            "id": "heatingCoil",
+            "label": "Heating Coil",
+            "minimumKey": "cupronickel",
+            "defaultKey": "cupronickel",
+            "tiers": [
+              {
+                "key": "cupronickel",
+                "label": "Cupronickel",
+                "durationMultiplier": 2,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5",
+                  "amount": 1,
+                  "displayName": "Cupronickel Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 1.5x",
+                    "Heat capacity: 1801 K",
+                    "Duration multiplier: 2x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/cupronickel_coil_block-e24ceffe0649.png",
+                  "dominantColor": "#5f3623"
+                },
+                "heat": 1801
+              },
+              {
+                "key": "kanthal",
+                "label": "Kanthal",
+                "durationMultiplier": 1,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@1",
+                  "amount": 1,
+                  "displayName": "Kanthal Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 2x",
+                    "Heat capacity: 2701 K",
+                    "Duration multiplier: 1x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/kanthal_coil_block-56a127698599.png",
+                  "dominantColor": "#5b6368"
+                },
+                "heat": 2701
+              },
+              {
+                "key": "nichrome",
+                "label": "Nichrome",
+                "durationMultiplier": 0.6666666666666666,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@2",
+                  "amount": 1,
+                  "displayName": "Nichrome Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 2.5x",
+                    "Heat capacity: 3601 K",
+                    "Duration multiplier: 0.667x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nichrome_coil_block-05fecfeb8da8.png",
+                  "dominantColor": "#5e5d70"
+                },
+                "heat": 3601
+              },
+              {
+                "key": "tpv",
+                "label": "TPV-Alloy",
+                "durationMultiplier": 0.5,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@3",
+                  "amount": 1,
+                  "displayName": "TPV-Alloy Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 3x",
+                    "Heat capacity: 4501 K",
+                    "Duration multiplier: 0.5x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/tpv-alloy_coil_block-885a9c5786cc.png",
+                  "dominantColor": "#7e006b"
+                },
+                "heat": 4501
+              },
+              {
+                "key": "hss_g",
+                "label": "HSS-G",
+                "durationMultiplier": 0.4,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@4",
+                  "amount": 1,
+                  "displayName": "HSS-G Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 3.5x",
+                    "Heat capacity: 5401 K",
+                    "Duration multiplier: 0.4x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-g_coil_block-2b83c3bf53f0.png",
+                  "dominantColor": "#424201"
+                },
+                "heat": 5401
+              },
+              {
+                "key": "hss_s",
+                "label": "HSS-S",
+                "durationMultiplier": 0.3333333333333333,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@9",
+                  "amount": 1,
+                  "displayName": "HSS-S Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 4x",
+                    "Heat capacity: 6301 K",
+                    "Duration multiplier: 0.333x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hss-s_coil_block-674da455f764.png",
+                  "dominantColor": "#410303"
+                },
+                "heat": 6301
+              },
+              {
+                "key": "naquadah",
+                "label": "Naquadah",
+                "durationMultiplier": 0.2857142857142857,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@5",
+                  "amount": 1,
+                  "displayName": "Naquadah Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 4.5x",
+                    "Heat capacity: 7201 K",
+                    "Duration multiplier: 0.286x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_coil_block-b436a04cce16.png",
+                  "dominantColor": "#222222"
+                },
+                "heat": 7201
+              },
+              {
+                "key": "naquadah_alloy",
+                "label": "Naquadah Alloy",
+                "durationMultiplier": 0.25,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@6",
+                  "amount": 1,
+                  "displayName": "Naquadah Alloy Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 5x",
+                    "Heat capacity: 8101 K",
+                    "Duration multiplier: 0.25x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/naquadah_alloy_coil_block-475d851b6beb.png",
+                  "dominantColor": "#262626"
+                },
+                "heat": 8101
+              },
+              {
+                "key": "trinium",
+                "label": "Trinium",
+                "durationMultiplier": 0.2222222222222222,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@10",
+                  "amount": 1,
+                  "displayName": "Trinium Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 5.5x",
+                    "Heat capacity: 9001 K",
+                    "Duration multiplier: 0.222x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/trinium_coil_block-6aeb20fc4638.png",
+                  "dominantColor": "#8e8e95"
+                },
+                "heat": 9001
+              },
+              {
+                "key": "electrum_flux",
+                "label": "Electrum Flux",
+                "durationMultiplier": 0.2,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@7",
+                  "amount": 1,
+                  "displayName": "Electrum Flux Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 6x",
+                    "Heat capacity: 9901 K",
+                    "Duration multiplier: 0.2x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fluxed_electrum_coil_block-305e26606f89.png",
+                  "dominantColor": "#9c8c38"
+                },
+                "heat": 9901
+              },
+              {
+                "key": "awakened_draconium",
+                "label": "Awakened Draconium",
+                "durationMultiplier": 0.18181818181818182,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@8",
+                  "amount": 1,
+                  "displayName": "Awakened Draconium Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 6.5x",
+                    "Heat capacity: 10801 K",
+                    "Duration multiplier: 0.182x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/awakened_draconium_coil_block-8be866b0fd15.png",
+                  "dominantColor": "#aa4301"
+                },
+                "heat": 10801
+              },
+              {
+                "key": "infinity",
+                "label": "Infinity",
+                "durationMultiplier": 0.16666666666666666,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@11",
+                  "amount": 1,
+                  "displayName": "Infinity Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 7x",
+                    "Heat capacity: 11701 K",
+                    "Duration multiplier: 0.167x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/infinity_coil_block-9956f783aa9b.png",
+                  "dominantColor": "#635a5a"
+                },
+                "heat": 11701
+              },
+              {
+                "key": "hypogen",
+                "label": "Hypogen",
+                "durationMultiplier": 0.15384615384615385,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@12",
+                  "amount": 1,
+                  "displayName": "Hypogen Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 7.5x",
+                    "Heat capacity: 12601 K",
+                    "Duration multiplier: 0.154x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/hypogen_coil_block-dd89cb0a22b5.png",
+                  "dominantColor": "#863f18"
+                },
+                "heat": 12601
+              },
+              {
+                "key": "eternal",
+                "label": "Eternal",
+                "durationMultiplier": 0.14285714285714285,
+                "resource": {
+                  "kind": "item",
+                  "id": "gregtech:gt.blockcasings5@13",
+                  "amount": 1,
+                  "displayName": "Eternal Coil Block",
+                  "tooltip": [
+                    "Heating coil tier",
+                    "+50% Speed per Coil Tier",
+                    "Speed: 8x",
+                    "Heat capacity: 13501 K",
+                    "Duration multiplier: 0.143x",
+                    "EU/t is not affected by coil tier"
+                  ],
+                  "consumed": false,
+                  "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/eternal_coil_block-b878fce8ef3b.png",
+                  "dominantColor": "#061f3b"
+                },
+                "heat": 13501
+              }
+            ]
+          }
+        ],
+        "programmedCircuit": "2",
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Pyrolyse Oven",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.pyro:ad99a38df8040b6f"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.pyro",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-distillery:fd43dc15f4dc3c87",
+        "name": "Distillery: Ethanol",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Distillery",
+        "minimumTier": "LV",
+        "durationTicks": 16,
+        "eut": 24,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.integrated_circuit@1",
+            "amount": 1,
+            "displayName": "Programmed Circuit 1",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/programmed_circuit_1-2742d10d1001.png",
+            "dominantColor": "#9fa58e",
+            "modId": "gregtech",
+            "consumed": false
+          },
+          {
+            "kind": "fluid",
+            "id": "biomass",
+            "amount": 40,
+            "displayName": "Biomass",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/biomass-72cfd2d890ce.png",
+            "dominantColor": "#648529"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "fluid",
+            "id": "bioethanol",
+            "amount": 20,
+            "displayName": "Ethanol",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-a26a44b1c856.png",
+            "dominantColor": "#ff6e00"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "distillery",
+            "label": "Distillery",
+            "kind": "single",
+            "machineType": "Distillery",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "dangote-distillus",
+            "label": "Dangote Distillus",
+            "kind": "multiblock",
+            "machineType": "Dangote Distillus",
+            "minimumTier": "LV",
+            "durationTicks": 8,
+            "eut": 3.6,
+            "machineConfigControls": [
+              {
+                "id": "voltageParallel",
+                "label": "Parallels per Tier",
+                "minimumKey": "per-tier-8",
+                "defaultKey": "per-tier-8",
+                "tiers": [
+                  {
+                    "key": "per-tier-8",
+                    "label": "8 per Voltage Tier",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/voltageParallel_per-tier-8",
+                      "amount": 1,
+                      "displayName": "8 per Voltage Tier",
+                      "tooltip": [
+                        "Distillery mode requires the full 12-layer tower: 8 parallels per voltage tier (GTNH wiki)"
+                      ],
+                      "consumed": false
+                    },
+                    "parallelPerVoltageTier": 8
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "mega-distillation-tower",
+            "label": "Mega Distillation Tower",
+            "kind": "multiblock",
+            "machineType": "Mega Distillation Tower",
+            "minimumTier": "LV",
+            "durationTicks": 8,
+            "eut": 12,
+            "machineConfigControls": [
+              {
+                "id": "structure-tower-height",
+                "label": "Tower Height",
+                "minimumKey": "tower-height-1",
+                "defaultKey": "tower-height-1",
+                "tiers": [
+                  {
+                    "key": "tower-height-1",
+                    "label": "Tower Height 1",
+                    "parallelMultiplier": 1.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/tower-height_1",
+                      "amount": 1,
+                      "displayName": "Tower Height 1",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "256 * (1 + Tower Height / 2) Parallels"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "tower-height-2",
+                    "label": "Tower Height 2",
+                    "parallelMultiplier": 2,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/tower-height_2",
+                      "amount": 1,
+                      "displayName": "Tower Height 2",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "256 * (1 + Tower Height / 2) Parallels"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "tower-height-3",
+                    "label": "Tower Height 3",
+                    "parallelMultiplier": 2.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/tower-height_3",
+                      "amount": 1,
+                      "displayName": "Tower Height 3",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "256 * (1 + Tower Height / 2) Parallels"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "tower-height-4",
+                    "label": "Tower Height 4",
+                    "parallelMultiplier": 3,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/tower-height_4",
+                      "amount": 1,
+                      "displayName": "Tower Height 4",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "256 * (1 + Tower Height / 2) Parallels"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "tower-height-5",
+                    "label": "Tower Height 5",
+                    "parallelMultiplier": 3.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/tower-height_5",
+                      "amount": 1,
+                      "displayName": "Tower Height 5",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "256 * (1 + Tower Height / 2) Parallels"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-256",
+                "defaultKey": "fixed-256",
+                "tiers": [
+                  {
+                    "key": "fixed-256",
+                    "label": "256 Parallels",
+                    "parallelMultiplier": 256,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-256",
+                      "amount": 1,
+                      "displayName": "256 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 256"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "programmedCircuit": "1",
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Distillery",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.distillery:fd43dc15f4dc3c87"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.distillery",
           "specialValue": 0
         }
       }
@@ -2146,7 +2795,7 @@
       },
       {
         "id": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
-        "recipeId": "oracle:stable-2.9.2:gregtech:gt-recipe-pyro:6926510eca4c5bc4",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-pyro:ad99a38df8040b6f",
         "machineCount": 1,
         "parallel": 1,
         "overclockTier": "HV",
@@ -2157,7 +2806,7 @@
         "coilTier": "nichrome",
         "enabled": true,
         "position": {
-          "x": 1320,
+          "x": 2200,
           "y": 0
         }
       },
@@ -2174,7 +2823,7 @@
         "machineHandlerId": "distillation-tower",
         "enabled": true,
         "position": {
-          "x": 1700,
+          "x": 2580,
           "y": -20
         }
       },
@@ -2191,7 +2840,7 @@
         "machineHandlerId": "large-chemical-reactor",
         "enabled": true,
         "position": {
-          "x": 2200,
+          "x": 3080,
           "y": 0
         }
       },
@@ -2208,21 +2857,8 @@
         "machineHandlerId": "distillation-tower",
         "enabled": true,
         "position": {
-          "x": 1760,
-          "y": 320
-        }
-      },
-      {
-        "id": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-electrolyzer:3f0674f0e10b4f6d",
-        "machineCount": 1,
-        "parallel": 1,
-        "overclockTier": "HV",
-        "machineHandlerId": "electrolyzer",
-        "enabled": true,
-        "position": {
-          "x": 2640,
-          "y": -320
+          "x": 2580,
+          "y": 380
         }
       },
       {
@@ -2234,7 +2870,7 @@
         "machineHandlerId": "electrolyzer",
         "enabled": true,
         "position": {
-          "x": 2640,
+          "x": 3520,
           "y": -60
         }
       },
@@ -2247,21 +2883,8 @@
         "machineHandlerId": "electrolyzer",
         "enabled": true,
         "position": {
-          "x": 2640,
+          "x": 3520,
           "y": 200
-        }
-      },
-      {
-        "id": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
-        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:022a40fc4f4f2f39",
-        "machineCount": 1,
-        "parallel": 1,
-        "overclockTier": "HV",
-        "machineHandlerId": "canning-machine",
-        "enabled": true,
-        "position": {
-          "x": 3080,
-          "y": -320
         }
       },
       {
@@ -2273,21 +2896,49 @@
         "machineHandlerId": "canning-machine",
         "enabled": true,
         "position": {
-          "x": 3080,
+          "x": 3960,
           "y": -60
         }
       },
       {
-        "id": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
-        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-canner:3f3f7ebd8239e893",
+        "id": "node-86c63f97-c13c-4895-bf47-ae77173c548d",
+        "recipeId": "oracle:stable-2.9.2:gregtech:gt-recipe-chemicalbath:bf2226492d0f1623",
         "machineCount": 1,
         "parallel": 1,
         "overclockTier": "HV",
-        "machineHandlerId": "canning-machine",
         "enabled": true,
         "position": {
-          "x": 3080,
-          "y": 200
+          "x": 1320,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-83f5c37d-259b-4687-b04b-f78c3b8af532",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-pyro:46c595e9947a4c58",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "powerEuT": 512,
+        "hatchVoltageTier": "HV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "coilTier": "nichrome",
+        "enabled": true,
+        "position": {
+          "x": 1760,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-f4aaa16c-a979-4097-a59f-a74cafcfcfd1",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-distillery:fd43dc15f4dc3c87",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "HV",
+        "enabled": true,
+        "position": {
+          "x": 2580,
+          "y": 780
         }
       }
     ],
@@ -2302,7 +2953,7 @@
         "targetPerSecond": 1200,
         "targetMode": "exact",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": 380
         }
       },
@@ -2338,7 +2989,7 @@
         "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/fertilizer-486eeb830648.png",
         "dominantColor": "#443327",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": 60
         }
       },
@@ -2350,7 +3001,7 @@
         "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/water-2db76ced2042.png",
         "dominantColor": "#324af4",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": 140
         }
       },
@@ -2362,7 +3013,7 @@
         "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ammonia-ccadcec0b30b.png",
         "dominantColor": "#afafaf",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": 220
         }
       },
@@ -2374,7 +3025,7 @@
         "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/carbon_dust-c421eecf1a4b.png",
         "dominantColor": "#6b7280",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": -280
         }
       },
@@ -2386,7 +3037,7 @@
         "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-db4ce49a39d6.png",
         "dominantColor": "#00799e",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": -20
         }
       },
@@ -2399,8 +3050,34 @@
         "dominantColor": "#595959",
         "drainMode": "trash",
         "position": {
-          "x": 3580,
+          "x": 4460,
           "y": 300
+        }
+      },
+      {
+        "id": "storage-ab3556cc-a6a7-4fc6-b0bd-8bfb61481960",
+        "kind": "fluid",
+        "resourceId": "bioethanol",
+        "displayName": "Ethanol",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-a26a44b1c856.png",
+        "dominantColor": "#ff6e00",
+        "targetPerSecond": 16.666666666666668,
+        "targetMode": "exact",
+        "position": {
+          "x": 4460,
+          "y": 780
+        }
+      },
+      {
+        "id": "storage-a8145075-c009-4c2b-92ee-73614acc7c44",
+        "kind": "fluid",
+        "resourceId": "bioethanol",
+        "displayName": "Ethanol",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/ethanol-a26a44b1c856.png",
+        "dominantColor": "#ff6e00",
+        "position": {
+          "x": 4460,
+          "y": -100
         }
       }
     ],
@@ -2414,8 +3091,8 @@
           "y": -380
         },
         "size": {
-          "width": 3520,
-          "height": 1000
+          "width": 4400,
+          "height": 1420
         }
       }
     ],
@@ -2440,16 +3117,6 @@
         "resourceKind": "item",
         "resourceId": "dreamcraft:maceratedplantmass",
         "label": "Plant Mass"
-      },
-      {
-        "id": "edge-1b9ad41d-bc67-4014-8045-8bd52b65ae3c",
-        "source": "node-6c4ce4a7-0a74-47ce-ad9b-723b2a8a6bfe",
-        "target": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
-        "sourceHandle": "output:item:gregtech%3Agt.metaitem.02%4032021:0",
-        "targetHandle": "input:item:gregtech%3Agt.metaitem.02%4032021:0",
-        "resourceKind": "item",
-        "resourceId": "gregtech:gt.metaitem.02@32021",
-        "label": "Bio Chaff"
       },
       {
         "id": "edge-d928a9ba-102b-4712-9c77-7fc19485b21b",
@@ -2490,16 +3157,6 @@
         "resourceKind": "item",
         "resourceId": "minecraft:reeds",
         "label": "Sugar Canes"
-      },
-      {
-        "id": "edge-a7038a37-e5c1-44d3-9c02-63688d0683f6",
-        "source": "storage-ff09af20-183f-4ccf-afa7-0e71cbcc1741",
-        "target": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
-        "sourceHandle": "output:fluid:water",
-        "targetHandle": "input:fluid:water:2",
-        "resourceKind": "fluid",
-        "resourceId": "water",
-        "label": "Water"
       },
       {
         "id": "edge-4e23d6d3-87e2-48a4-a618-91d99a7add0e",
@@ -2552,16 +3209,6 @@
         "label": "Water"
       },
       {
-        "id": "edge-44a24ee4-b255-4828-bec0-9efe3cd784b6",
-        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
-        "target": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
-        "sourceHandle": "output:fluid:bioethanol:3",
-        "targetHandle": "input:fluid:bioethanol:1",
-        "resourceKind": "fluid",
-        "resourceId": "bioethanol",
-        "label": "Ethanol"
-      },
-      {
         "id": "edge-35d0f04e-d3d4-499a-b20c-2a299ce0ae0c",
         "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
         "target": "node-2e37f946-897e-443a-8358-574085ffb0e4",
@@ -2580,26 +3227,6 @@
         "resourceKind": "fluid",
         "resourceId": "aceticacid",
         "label": "Acetic Acid"
-      },
-      {
-        "id": "edge-3ac38d8d-1cf2-4013-89f7-efed3662b5ea",
-        "source": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
-        "target": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030706:0",
-        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030706:0",
-        "resourceKind": "item",
-        "resourceId": "gregtech:gt.metaitem.01@30706",
-        "label": "Ethanol Cell"
-      },
-      {
-        "id": "edge-f9c522a8-5428-46ca-ba01-45c10cc09998",
-        "source": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "target": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
-        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030013:2",
-        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030013:0",
-        "resourceKind": "item",
-        "resourceId": "gregtech:gt.metaitem.01@30013",
-        "label": "Oxygen Cell"
       },
       {
         "id": "edge-912d4a58-db86-4220-96c8-2e95cc5a362d",
@@ -2622,26 +3249,6 @@
         "label": "Oxygen Cell"
       },
       {
-        "id": "edge-a2de37ef-014a-47f5-817f-588e88ff71b6",
-        "source": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "target": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
-        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%4030001:1",
-        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%4030001:0",
-        "resourceKind": "item",
-        "resourceId": "gregtech:gt.metaitem.01@30001",
-        "label": "Hydrogen Cell"
-      },
-      {
-        "id": "edge-c5ffe39d-0e80-4f53-9586-9afc59319a46",
-        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
-        "target": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
-        "targetHandle": "input:item:ic2%3Aitemcellempty:1",
-        "resourceKind": "item",
-        "resourceId": "ic2:itemcellempty",
-        "label": "Empty Cell"
-      },
-      {
         "id": "edge-8ff7e642-7fa7-4c94-92d5-454dd65c7e46",
         "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
         "target": "node-2e37f946-897e-443a-8358-574085ffb0e4",
@@ -2657,26 +3264,6 @@
         "target": "node-bd04a201-59e3-495e-bb0b-82aa55d39abf",
         "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
         "targetHandle": "input:item:ic2%3Aitemcellempty:0",
-        "resourceKind": "item",
-        "resourceId": "ic2:itemcellempty",
-        "label": "Empty Cell"
-      },
-      {
-        "id": "edge-9e301505-c589-4cec-8213-2061fdb46d63",
-        "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
-        "target": "node-8fcbca90-d152-4ca1-a68d-6c426faa8dd4",
-        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
-        "targetHandle": "input:item:ic2%3Aitemcellempty:0",
-        "resourceKind": "item",
-        "resourceId": "ic2:itemcellempty",
-        "label": "Empty Cell"
-      },
-      {
-        "id": "edge-6a28204d-0900-4ae1-8c32-5038235e3c9e",
-        "source": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
-        "target": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "sourceHandle": "output:item:ic2%3Aitemcellempty:0",
-        "targetHandle": "input:item:ic2%3Aitemcellempty:1",
         "resourceKind": "item",
         "resourceId": "ic2:itemcellempty",
         "label": "Empty Cell"
@@ -2702,16 +3289,6 @@
         "label": "Hydrogen"
       },
       {
-        "id": "edge-825e36a1-061b-4157-83b0-6f070bc2230b",
-        "source": "node-fe5e31fb-37d3-4e77-8552-13e4496a426a",
-        "target": "storage-43eee5b3-4527-4629-ad0c-150c5eedef4b",
-        "sourceHandle": "output:fluid:hydrogen:1",
-        "targetHandle": "input:fluid:hydrogen",
-        "resourceKind": "fluid",
-        "resourceId": "hydrogen",
-        "label": "Hydrogen"
-      },
-      {
         "id": "edge-aa183d9d-1c94-4fa8-88fa-1965f7e75527",
         "source": "node-95b8c302-d434-4bf7-9c4c-ab9b1dfbee62",
         "target": "storage-1c0a3a52-d198-4fd0-92d6-35e8d4b03e98",
@@ -2720,16 +3297,6 @@
         "resourceKind": "fluid",
         "resourceId": "oxygen",
         "label": "Oxygen"
-      },
-      {
-        "id": "edge-431ca49f-6346-46b4-b160-e53d361da297",
-        "source": "node-9cfa4afd-c74f-473e-ba75-ab19b826231f",
-        "target": "storage-4fe63517-7079-49b2-ae43-8b35f3335eaf",
-        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402010:0",
-        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402010",
-        "resourceKind": "item",
-        "resourceId": "gregtech:gt.metaitem.01@2010",
-        "label": "Carbon Dust"
       },
       {
         "id": "edge-764c1538-4f0e-449d-85fa-a17a46c3d350",
@@ -2770,6 +3337,86 @@
         "resourceKind": "fluid",
         "resourceId": "carbondioxide",
         "label": "Carbon Dioxide"
+      },
+      {
+        "id": "edge-bfc863c6-ca4c-47ce-b221-1c1bc67562af",
+        "source": "node-6c4ce4a7-0a74-47ce-ad9b-723b2a8a6bfe",
+        "target": "node-86c63f97-c13c-4895-bf47-ae77173c548d",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.02%4032021:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.02%4032021:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.02@32021",
+        "label": "Bio Chaff"
+      },
+      {
+        "id": "edge-9dce4045-3fe6-4742-a848-ace32653fe93",
+        "source": "storage-ff09af20-183f-4ccf-afa7-0e71cbcc1741",
+        "target": "node-86c63f97-c13c-4895-bf47-ae77173c548d",
+        "sourceHandle": "output:fluid:water",
+        "targetHandle": "input:fluid:water:1",
+        "resourceKind": "fluid",
+        "resourceId": "water",
+        "label": "Water"
+      },
+      {
+        "id": "edge-f0339d07-8d1b-4d7c-8a9e-587441123461",
+        "source": "storage-ff09af20-183f-4ccf-afa7-0e71cbcc1741",
+        "target": "node-83f5c37d-259b-4687-b04b-f78c3b8af532",
+        "sourceHandle": "output:fluid:water",
+        "targetHandle": "input:fluid:water:2",
+        "resourceKind": "fluid",
+        "resourceId": "water",
+        "label": "Water"
+      },
+      {
+        "id": "edge-8bfbb285-cb41-4804-8485-b78145581e99",
+        "source": "node-86c63f97-c13c-4895-bf47-ae77173c548d",
+        "target": "node-83f5c37d-259b-4687-b04b-f78c3b8af532",
+        "sourceHandle": "output:item:forestry%3Amulch:0",
+        "targetHandle": "input:item:forestry%3Amulch:0",
+        "resourceKind": "item",
+        "resourceId": "forestry:mulch",
+        "label": "Mulch"
+      },
+      {
+        "id": "edge-06b43774-a67e-451f-be20-8738ff6b9ae1",
+        "source": "node-83f5c37d-259b-4687-b04b-f78c3b8af532",
+        "target": "node-c5b6df57-0f32-4be8-a40e-6db20b9e5b1e",
+        "sourceHandle": "output:fluid:biomass:0",
+        "targetHandle": "input:fluid:biomass:1",
+        "resourceKind": "fluid",
+        "resourceId": "biomass",
+        "label": "Biomass"
+      },
+      {
+        "id": "edge-8bd19825-0c89-45b2-9ff7-9a4d4cd7b086",
+        "source": "node-83f5c37d-259b-4687-b04b-f78c3b8af532",
+        "target": "node-f4aaa16c-a979-4097-a59f-a74cafcfcfd1",
+        "sourceHandle": "output:fluid:biomass:0",
+        "targetHandle": "input:fluid:biomass:1",
+        "resourceKind": "fluid",
+        "resourceId": "biomass",
+        "label": "Biomass"
+      },
+      {
+        "id": "edge-9af005c8-207d-44ca-84b1-aae305432ffd",
+        "source": "node-f4aaa16c-a979-4097-a59f-a74cafcfcfd1",
+        "target": "storage-ab3556cc-a6a7-4fc6-b0bd-8bfb61481960",
+        "sourceHandle": "output:fluid:bioethanol:0",
+        "targetHandle": "input:fluid:bioethanol",
+        "resourceKind": "fluid",
+        "resourceId": "bioethanol",
+        "label": "Ethanol"
+      },
+      {
+        "id": "edge-7be99abe-118d-4ff0-8903-11f495674a3c",
+        "source": "node-0a23b20a-ea7c-410d-a013-eece4bf54e10",
+        "target": "storage-a8145075-c009-4c2b-92ee-73614acc7c44",
+        "sourceHandle": "output:fluid:bioethanol:3",
+        "targetHandle": "input:fluid:bioethanol",
+        "resourceKind": "fluid",
+        "resourceId": "bioethanol",
+        "label": "Ethanol"
       }
     ],
     "fuelProfiles": [
@@ -2799,7 +3446,7 @@
     "notes": "Dataset-backed plan. Recipes must come from a normalized GTNH dataset.",
     "metadata": {
       "createdAt": "2026-12-04T14:02:22.204Z",
-      "updatedAt": "2026-12-04T14:48:11.259Z"
+      "updatedAt": "2026-12-06T15:06:21.203Z"
     }
   }
 }

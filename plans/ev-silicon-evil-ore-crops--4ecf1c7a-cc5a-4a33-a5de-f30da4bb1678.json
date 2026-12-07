@@ -1,0 +1,4678 @@
+{
+  "schema": "gtnh-folder-plan.v1",
+  "meta": {
+    "id": "4ecf1c7a-cc5a-4a33-a5de-f30da4bb1678",
+    "name": "EV Silicon (Evil Ore crops)",
+    "createdAt": "2026-12-07T15:51:49.390Z",
+    "updatedAt": "2026-12-07T18:35:51.815Z",
+    "metaUpdatedAt": "2026-12-07T18:35:51.815Z"
+  },
+  "plan": {
+    "schemaVersion": 1,
+    "id": "4ecf1c7a-cc5a-4a33-a5de-f30da4bb1678",
+    "name": "EV Silicon (Evil Ore crops)",
+    "view": {
+      "canvasPattern": "dots",
+      "canvasTheme": "charcoal",
+      "fixedEdgeWidth": false,
+      "linePulseMode": false,
+      "rateUnit": "minute",
+      "leftPanelOpen": true,
+      "rightPanelOpen": true,
+      "showHiddenResources": false,
+      "favouritesOnly": false,
+      "trendsOpen": true,
+      "hiddenResourceKeys": [],
+      "favouriteResourceKeys": []
+    },
+    "solveMode": true,
+    "planMode": true,
+    "recipes": [
+      {
+        "id": "oracle:local-2.9.0-beta-2:cropsnh-crop:cropsnh:cropsnh-evilore",
+        "name": "Crop Farm: Evil Ore",
+        "kind": "crop_produce",
+        "category": "cropsnh-crop",
+        "machineType": "Crop Farm",
+        "minimumTier": "NONE",
+        "durationTicks": 3840,
+        "eut": 0,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "factoryflow:cropsnh_seed:cropsnh-evilore",
+            "amount": 1,
+            "displayName": "Evil Ore Seeds",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/evil_ore_seeds-7e6f8b412147.png",
+            "dominantColor": "#b4aba4",
+            "modId": "cropsnh",
+            "tooltip": [
+              "CropsNH crop seed",
+              "Crop: Evil Ore",
+              "com.gtnewhorizon.cropsnh.crops.material.CropEvilOre"
+            ],
+            "neiSlot": {
+              "x": 34,
+              "y": 35
+            },
+            "consumed": false
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2522",
+            "amount": 1.459426,
+            "displayName": "Nether Quartz Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nether_quartz_dust-62e72d433ef1.png",
+            "dominantColor": "#887c7c",
+            "modId": "gregtech",
+            "neiSlot": {
+              "x": 124,
+              "y": 35
+            },
+            "chance": 0.6666
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2516",
+            "amount": 0.364966,
+            "displayName": "Certus Quartz Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/certus_quartz_dust-212622cb6edb.png",
+            "dominantColor": "#7c7c88",
+            "modId": "gregtech",
+            "neiSlot": {
+              "x": 142,
+              "y": 35
+            },
+            "chance": 0.1667
+          },
+          {
+            "kind": "item",
+            "id": "minecraft:quartz",
+            "amount": 0.364966,
+            "displayName": "Nether Quartz",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nether_quartz-0d4f49e97c37.png",
+            "dominantColor": "#9f9085",
+            "modId": "minecraft",
+            "neiSlot": {
+              "x": 160,
+              "y": 35
+            },
+            "chance": 0.1667
+          }
+        ],
+        "notes": "Exported by the GTNH calculation oracle from the live CropsNH crop registry. Tier 8, 1600 growth points, base drop chance x0.66342044.\nRates use the exact CropsNH growth and gain formulas from the game (256-tick cycles, nutrient supply vs Tier x 10 demand, dropChance x 1.03^Gain drop rounds). Machine count = number of planted crops. Resistance does not affect steady-state rates.",
+        "machineHandlers": [
+          {
+            "machineType": "Crop Manager",
+            "minimumTier": "NONE",
+            "eut": 0,
+            "id": "crop-manager",
+            "label": "Crop Manager",
+            "kind": "single",
+            "machineConfigControls": [
+              {
+                "id": "cropGrowthStat",
+                "label": "Growth",
+                "minimumKey": "1",
+                "defaultKey": "31",
+                "tiers": [
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "3",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "3"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "4",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "4"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "5",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "5"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "6",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "6"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "7",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "7"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "8",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "8"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "9",
+                    "label": "9",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "9"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "10",
+                    "label": "10",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "10"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "11",
+                    "label": "11",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "11"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "12",
+                    "label": "12",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "12"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "13",
+                    "label": "13",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "13"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "14",
+                    "label": "14",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "14"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "15",
+                    "label": "15",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "15"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "16",
+                    "label": "16",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "16"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "17",
+                    "label": "17",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "17"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "18",
+                    "label": "18",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "18"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "19",
+                    "label": "19",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "19"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "20",
+                    "label": "20",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "20"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "21",
+                    "label": "21",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "21"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "22",
+                    "label": "22",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "22"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "23",
+                    "label": "23",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "23"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "24",
+                    "label": "24",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "24"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "25",
+                    "label": "25",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "25"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "26",
+                    "label": "26",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "26"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "27",
+                    "label": "27",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "27"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "28",
+                    "label": "28",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "28"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "29",
+                    "label": "29",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "29"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "30",
+                    "label": "30",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "30"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "31",
+                    "label": "31",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "31"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropGainStat",
+                "label": "Gain",
+                "minimumKey": "1",
+                "defaultKey": "31",
+                "tiers": [
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "3",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "3"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "4",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "4"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "5",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "5"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "6",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "6"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "7",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "7"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "8",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "8"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "9",
+                    "label": "9",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "9"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "10",
+                    "label": "10",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "10"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "11",
+                    "label": "11",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "11"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "12",
+                    "label": "12",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "12"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "13",
+                    "label": "13",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "13"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "14",
+                    "label": "14",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "14"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "15",
+                    "label": "15",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "15"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "16",
+                    "label": "16",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "16"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "17",
+                    "label": "17",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "17"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "18",
+                    "label": "18",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "18"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "19",
+                    "label": "19",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "19"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "20",
+                    "label": "20",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "20"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "21",
+                    "label": "21",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "21"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "22",
+                    "label": "22",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "22"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "23",
+                    "label": "23",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "23"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "24",
+                    "label": "24",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "24"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "25",
+                    "label": "25",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "25"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "26",
+                    "label": "26",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "26"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "27",
+                    "label": "27",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "27"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "28",
+                    "label": "28",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "28"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "29",
+                    "label": "29",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "29"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "30",
+                    "label": "30",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "30"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "31",
+                    "label": "31",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "31"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropWater",
+                "label": "Water",
+                "minimumKey": "0",
+                "defaultKey": "100",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "Dry",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropWater",
+                      "amount": 1,
+                      "displayName": "Water Bucket",
+                      "tooltip": [
+                        "Dry"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "50",
+                    "label": "Half",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropWater",
+                      "amount": 1,
+                      "displayName": "Water Bucket",
+                      "tooltip": [
+                        "Half"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "100",
+                    "label": "Full",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropWater",
+                      "amount": 1,
+                      "displayName": "Water Bucket",
+                      "tooltip": [
+                        "Full"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropFertilizer",
+                "label": "Fert",
+                "minimumKey": "0",
+                "defaultKey": "100",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "None",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropFertilizer",
+                      "amount": 1,
+                      "displayName": "Fertilizer",
+                      "tooltip": [
+                        "None"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "50",
+                    "label": "Half",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropFertilizer",
+                      "amount": 1,
+                      "displayName": "Fertilizer",
+                      "tooltip": [
+                        "Half"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "100",
+                    "label": "Full",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropFertilizer",
+                      "amount": 1,
+                      "displayName": "Fertilizer",
+                      "tooltip": [
+                        "Full"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropSky",
+                "label": "Sky",
+                "minimumKey": "no",
+                "defaultKey": "yes",
+                "tiers": [
+                  {
+                    "key": "no",
+                    "label": "Covered",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropSky",
+                      "amount": 1,
+                      "displayName": "Daylight Detector",
+                      "tooltip": [
+                        "Covered"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "yes",
+                    "label": "Open",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropSky",
+                      "amount": 1,
+                      "displayName": "Daylight Detector",
+                      "tooltip": [
+                        "Open"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropBiome",
+                "label": "Biome",
+                "minimumKey": "none",
+                "defaultKey": "two-tags",
+                "tiers": [
+                  {
+                    "key": "none",
+                    "label": "None",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "None"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "humid-60",
+                    "label": "60%",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "60%"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "humid-70",
+                    "label": "70%",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "70%"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "humid",
+                    "label": "80%",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "80%"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "one-tag",
+                    "label": "1 Tag",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "1 Tag"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "two-tags",
+                    "label": "2 Tags",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "2 Tags"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropManagerTier",
+                "label": "Manager",
+                "minimumKey": "1",
+                "defaultKey": "1",
+                "tiers": [
+                  {
+                    "key": "1",
+                    "label": "LV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_lv",
+                      "amount": 1,
+                      "displayName": "Basic Crop Manager",
+                      "tooltip": [
+                        "LV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "MV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_mv",
+                      "amount": 1,
+                      "displayName": "Advanced Crop Manager",
+                      "tooltip": [
+                        "MV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "HV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_hv",
+                      "amount": 1,
+                      "displayName": "Advanced Crop Manager II",
+                      "tooltip": [
+                        "HV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "EV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_ev",
+                      "amount": 1,
+                      "displayName": "Advanced Crop Manager III",
+                      "tooltip": [
+                        "EV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "IV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_iv",
+                      "amount": 1,
+                      "displayName": "Advanced Crop Manager IV",
+                      "tooltip": [
+                        "IV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "LuV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_luv",
+                      "amount": 1,
+                      "displayName": "Elite Crop Manager",
+                      "tooltip": [
+                        "LuV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "ZPM",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_zpm",
+                      "amount": 1,
+                      "displayName": "Elite Crop Manager II",
+                      "tooltip": [
+                        "ZPM"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "UV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_uv",
+                      "amount": 1,
+                      "displayName": "Ultimate Crop Manager",
+                      "tooltip": [
+                        "UV"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "machineType": "Industrial Farm",
+            "minimumTier": "MV",
+            "eut": 0,
+            "id": "crop-industrial-farm",
+            "label": "Industrial Farm",
+            "kind": "multiblock",
+            "machineConfigControls": [
+              {
+                "id": "cropGrowthStat",
+                "label": "Growth",
+                "minimumKey": "1",
+                "defaultKey": "31",
+                "tiers": [
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "3",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "3"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "4",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "4"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "5",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "5"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "6",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "6"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "7",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "7"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "8",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "8"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "9",
+                    "label": "9",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "9"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "10",
+                    "label": "10",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "10"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "11",
+                    "label": "11",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "11"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "12",
+                    "label": "12",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "12"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "13",
+                    "label": "13",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "13"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "14",
+                    "label": "14",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "14"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "15",
+                    "label": "15",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "15"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "16",
+                    "label": "16",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "16"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "17",
+                    "label": "17",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "17"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "18",
+                    "label": "18",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "18"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "19",
+                    "label": "19",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "19"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "20",
+                    "label": "20",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "20"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "21",
+                    "label": "21",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "21"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "22",
+                    "label": "22",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "22"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "23",
+                    "label": "23",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "23"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "24",
+                    "label": "24",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "24"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "25",
+                    "label": "25",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "25"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "26",
+                    "label": "26",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "26"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "27",
+                    "label": "27",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "27"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "28",
+                    "label": "28",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "28"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "29",
+                    "label": "29",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "29"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "30",
+                    "label": "30",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "30"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "31",
+                    "label": "31",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGrowthStat",
+                      "amount": 1,
+                      "displayName": "Crop Sticks",
+                      "tooltip": [
+                        "31"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropGainStat",
+                "label": "Gain",
+                "minimumKey": "1",
+                "defaultKey": "31",
+                "tiers": [
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "3",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "3"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "4",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "4"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "5",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "5"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "6",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "6"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "7",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "7"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "8",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "8"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "9",
+                    "label": "9",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "9"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "10",
+                    "label": "10",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "10"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "11",
+                    "label": "11",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "11"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "12",
+                    "label": "12",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "12"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "13",
+                    "label": "13",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "13"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "14",
+                    "label": "14",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "14"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "15",
+                    "label": "15",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "15"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "16",
+                    "label": "16",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "16"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "17",
+                    "label": "17",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "17"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "18",
+                    "label": "18",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "18"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "19",
+                    "label": "19",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "19"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "20",
+                    "label": "20",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "20"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "21",
+                    "label": "21",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "21"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "22",
+                    "label": "22",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "22"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "23",
+                    "label": "23",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "23"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "24",
+                    "label": "24",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "24"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "25",
+                    "label": "25",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "25"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "26",
+                    "label": "26",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "26"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "27",
+                    "label": "27",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "27"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "28",
+                    "label": "28",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "28"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "29",
+                    "label": "29",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "29"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "30",
+                    "label": "30",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "30"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "31",
+                    "label": "31",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropGainStat",
+                      "amount": 1,
+                      "displayName": "Plant Lens",
+                      "tooltip": [
+                        "31"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropBiome",
+                "label": "Biome",
+                "minimumKey": "none",
+                "defaultKey": "two-tags",
+                "tiers": [
+                  {
+                    "key": "none",
+                    "label": "None",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "None"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "humid-60",
+                    "label": "60%",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "60%"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "humid-70",
+                    "label": "70%",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "70%"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "humid",
+                    "label": "80%",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "80%"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "one-tag",
+                    "label": "1 Tag",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "1 Tag"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "two-tags",
+                    "label": "2 Tags",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropBiome",
+                      "amount": 1,
+                      "displayName": "Grass Block",
+                      "tooltip": [
+                        "2 Tags"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropSeedBedTier",
+                "label": "Seed Bed",
+                "minimumKey": "2",
+                "defaultKey": "2",
+                "tiers": [
+                  {
+                    "key": "2",
+                    "label": "MV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_mv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (MV)",
+                      "tooltip": [
+                        "MV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "HV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_hv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (HV)",
+                      "tooltip": [
+                        "HV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "EV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_ev",
+                      "amount": 1,
+                      "displayName": "Seed Bed (EV)",
+                      "tooltip": [
+                        "EV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "IV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_iv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (IV)",
+                      "tooltip": [
+                        "IV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "LuV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_luv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (LuV)",
+                      "tooltip": [
+                        "LuV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "ZPM",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_zpm",
+                      "amount": 1,
+                      "displayName": "Seed Bed (ZPM)",
+                      "tooltip": [
+                        "ZPM"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "UV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_uv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (UV)",
+                      "tooltip": [
+                        "UV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "9",
+                    "label": "UHV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_uhv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (UHV)",
+                      "tooltip": [
+                        "UHV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "10",
+                    "label": "UEV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_uev",
+                      "amount": 1,
+                      "displayName": "Seed Bed (UEV)",
+                      "tooltip": [
+                        "UEV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "11",
+                    "label": "UIV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_uiv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (UIV)",
+                      "tooltip": [
+                        "UIV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "12",
+                    "label": "UMV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_umv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (UMV)",
+                      "tooltip": [
+                        "UMV"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "13",
+                    "label": "UXV",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_voltage_uxv",
+                      "amount": 1,
+                      "displayName": "Seed Bed (UXV)",
+                      "tooltip": [
+                        "UXV"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropIfGrowthUnits",
+                "label": "Growth Units",
+                "minimumKey": "0",
+                "defaultKey": "0",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "0",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "0"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "3",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "3"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "4",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "4"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "5",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "5"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "6",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "6"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "7",
+                    "label": "7",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "7"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "8",
+                    "label": "8",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "8"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "9",
+                    "label": "9",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "9"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "10",
+                    "label": "10",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "10"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "11",
+                    "label": "11",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "11"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "12",
+                    "label": "12",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_growth_unit",
+                      "amount": 1,
+                      "displayName": "Growth Acceleration Unit (MV)",
+                      "tooltip": [
+                        "12"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropIfFertilized",
+                "label": "Fert",
+                "minimumKey": "no",
+                "defaultKey": "yes",
+                "tiers": [
+                  {
+                    "key": "no",
+                    "label": "None",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropIfFertilized",
+                      "amount": 1,
+                      "displayName": "Fertilizer",
+                      "tooltip": [
+                        "None"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "yes",
+                    "label": "Fed",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:cropIfFertilized",
+                      "amount": 1,
+                      "displayName": "Fertilizer",
+                      "tooltip": [
+                        "Fed"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropIfFertilizerUnits",
+                "label": "Fert Unit",
+                "minimumKey": "0",
+                "defaultKey": "0",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "0",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_fertilizer_unit",
+                      "amount": 1,
+                      "displayName": "Fertilization Unit (MV)",
+                      "tooltip": [
+                        "0"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_fertilizer_unit",
+                      "amount": 1,
+                      "displayName": "Fertilization Unit (MV)",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropIfHarvestUnits",
+                "label": "Harvesting",
+                "minimumKey": "0",
+                "defaultKey": "0",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "0",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_harvest_unit",
+                      "amount": 1,
+                      "displayName": "Advanced Harvesting Unit (MV)",
+                      "tooltip": [
+                        "0"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_harvest_unit",
+                      "amount": 1,
+                      "displayName": "Advanced Harvesting Unit (MV)",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_harvest_unit",
+                      "amount": 1,
+                      "displayName": "Advanced Harvesting Unit (MV)",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropIfEnvironmentUnits",
+                "label": "Biome Cards",
+                "minimumKey": "0",
+                "defaultKey": "0",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "0",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_environment_unit",
+                      "amount": 1,
+                      "displayName": "Environmental Enhancement Unit (MV)",
+                      "tooltip": [
+                        "0"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_environment_unit",
+                      "amount": 1,
+                      "displayName": "Environmental Enhancement Unit (MV)",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_environment_unit",
+                      "amount": 1,
+                      "displayName": "Environmental Enhancement Unit (MV)",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "cropIfOverclocks",
+                "label": "Overclocks",
+                "minimumKey": "0",
+                "defaultKey": "0",
+                "tiers": [
+                  {
+                    "key": "0",
+                    "label": "0",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "0"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "1",
+                    "label": "1",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "1"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "2",
+                    "label": "2",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "2"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "3",
+                    "label": "3",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "3"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "4",
+                    "label": "4",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "4"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "5",
+                    "label": "5",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "5"
+                      ]
+                    }
+                  },
+                  {
+                    "key": "6",
+                    "label": "6",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:crop_if_overclock",
+                      "amount": 1,
+                      "displayName": "Overclocked Growth Acceleration Unit (ZPM)",
+                      "tooltip": [
+                        "6"
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "machineConfigControls": [
+          {
+            "id": "cropGrowthStat",
+            "label": "Growth",
+            "minimumKey": "1",
+            "defaultKey": "31",
+            "tiers": [
+              {
+                "key": "1",
+                "label": "1",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "1"
+                  ]
+                }
+              },
+              {
+                "key": "2",
+                "label": "2",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "2"
+                  ]
+                }
+              },
+              {
+                "key": "3",
+                "label": "3",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "3"
+                  ]
+                }
+              },
+              {
+                "key": "4",
+                "label": "4",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "4"
+                  ]
+                }
+              },
+              {
+                "key": "5",
+                "label": "5",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "5"
+                  ]
+                }
+              },
+              {
+                "key": "6",
+                "label": "6",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "6"
+                  ]
+                }
+              },
+              {
+                "key": "7",
+                "label": "7",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "7"
+                  ]
+                }
+              },
+              {
+                "key": "8",
+                "label": "8",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "8"
+                  ]
+                }
+              },
+              {
+                "key": "9",
+                "label": "9",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "9"
+                  ]
+                }
+              },
+              {
+                "key": "10",
+                "label": "10",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "10"
+                  ]
+                }
+              },
+              {
+                "key": "11",
+                "label": "11",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "11"
+                  ]
+                }
+              },
+              {
+                "key": "12",
+                "label": "12",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "12"
+                  ]
+                }
+              },
+              {
+                "key": "13",
+                "label": "13",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "13"
+                  ]
+                }
+              },
+              {
+                "key": "14",
+                "label": "14",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "14"
+                  ]
+                }
+              },
+              {
+                "key": "15",
+                "label": "15",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "15"
+                  ]
+                }
+              },
+              {
+                "key": "16",
+                "label": "16",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "16"
+                  ]
+                }
+              },
+              {
+                "key": "17",
+                "label": "17",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "17"
+                  ]
+                }
+              },
+              {
+                "key": "18",
+                "label": "18",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "18"
+                  ]
+                }
+              },
+              {
+                "key": "19",
+                "label": "19",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "19"
+                  ]
+                }
+              },
+              {
+                "key": "20",
+                "label": "20",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "20"
+                  ]
+                }
+              },
+              {
+                "key": "21",
+                "label": "21",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "21"
+                  ]
+                }
+              },
+              {
+                "key": "22",
+                "label": "22",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "22"
+                  ]
+                }
+              },
+              {
+                "key": "23",
+                "label": "23",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "23"
+                  ]
+                }
+              },
+              {
+                "key": "24",
+                "label": "24",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "24"
+                  ]
+                }
+              },
+              {
+                "key": "25",
+                "label": "25",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "25"
+                  ]
+                }
+              },
+              {
+                "key": "26",
+                "label": "26",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "26"
+                  ]
+                }
+              },
+              {
+                "key": "27",
+                "label": "27",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "27"
+                  ]
+                }
+              },
+              {
+                "key": "28",
+                "label": "28",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "28"
+                  ]
+                }
+              },
+              {
+                "key": "29",
+                "label": "29",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "29"
+                  ]
+                }
+              },
+              {
+                "key": "30",
+                "label": "30",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "30"
+                  ]
+                }
+              },
+              {
+                "key": "31",
+                "label": "31",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGrowthStat",
+                  "amount": 1,
+                  "displayName": "Crop Sticks",
+                  "tooltip": [
+                    "31"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "cropGainStat",
+            "label": "Gain",
+            "minimumKey": "1",
+            "defaultKey": "31",
+            "tiers": [
+              {
+                "key": "1",
+                "label": "1",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "1"
+                  ]
+                }
+              },
+              {
+                "key": "2",
+                "label": "2",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "2"
+                  ]
+                }
+              },
+              {
+                "key": "3",
+                "label": "3",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "3"
+                  ]
+                }
+              },
+              {
+                "key": "4",
+                "label": "4",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "4"
+                  ]
+                }
+              },
+              {
+                "key": "5",
+                "label": "5",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "5"
+                  ]
+                }
+              },
+              {
+                "key": "6",
+                "label": "6",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "6"
+                  ]
+                }
+              },
+              {
+                "key": "7",
+                "label": "7",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "7"
+                  ]
+                }
+              },
+              {
+                "key": "8",
+                "label": "8",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "8"
+                  ]
+                }
+              },
+              {
+                "key": "9",
+                "label": "9",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "9"
+                  ]
+                }
+              },
+              {
+                "key": "10",
+                "label": "10",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "10"
+                  ]
+                }
+              },
+              {
+                "key": "11",
+                "label": "11",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "11"
+                  ]
+                }
+              },
+              {
+                "key": "12",
+                "label": "12",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "12"
+                  ]
+                }
+              },
+              {
+                "key": "13",
+                "label": "13",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "13"
+                  ]
+                }
+              },
+              {
+                "key": "14",
+                "label": "14",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "14"
+                  ]
+                }
+              },
+              {
+                "key": "15",
+                "label": "15",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "15"
+                  ]
+                }
+              },
+              {
+                "key": "16",
+                "label": "16",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "16"
+                  ]
+                }
+              },
+              {
+                "key": "17",
+                "label": "17",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "17"
+                  ]
+                }
+              },
+              {
+                "key": "18",
+                "label": "18",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "18"
+                  ]
+                }
+              },
+              {
+                "key": "19",
+                "label": "19",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "19"
+                  ]
+                }
+              },
+              {
+                "key": "20",
+                "label": "20",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "20"
+                  ]
+                }
+              },
+              {
+                "key": "21",
+                "label": "21",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "21"
+                  ]
+                }
+              },
+              {
+                "key": "22",
+                "label": "22",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "22"
+                  ]
+                }
+              },
+              {
+                "key": "23",
+                "label": "23",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "23"
+                  ]
+                }
+              },
+              {
+                "key": "24",
+                "label": "24",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "24"
+                  ]
+                }
+              },
+              {
+                "key": "25",
+                "label": "25",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "25"
+                  ]
+                }
+              },
+              {
+                "key": "26",
+                "label": "26",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "26"
+                  ]
+                }
+              },
+              {
+                "key": "27",
+                "label": "27",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "27"
+                  ]
+                }
+              },
+              {
+                "key": "28",
+                "label": "28",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "28"
+                  ]
+                }
+              },
+              {
+                "key": "29",
+                "label": "29",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "29"
+                  ]
+                }
+              },
+              {
+                "key": "30",
+                "label": "30",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "30"
+                  ]
+                }
+              },
+              {
+                "key": "31",
+                "label": "31",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropGainStat",
+                  "amount": 1,
+                  "displayName": "Plant Lens",
+                  "tooltip": [
+                    "31"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "cropWater",
+            "label": "Water",
+            "minimumKey": "0",
+            "defaultKey": "100",
+            "tiers": [
+              {
+                "key": "0",
+                "label": "Dry",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropWater",
+                  "amount": 1,
+                  "displayName": "Water Bucket",
+                  "tooltip": [
+                    "Dry"
+                  ]
+                }
+              },
+              {
+                "key": "50",
+                "label": "Half",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropWater",
+                  "amount": 1,
+                  "displayName": "Water Bucket",
+                  "tooltip": [
+                    "Half"
+                  ]
+                }
+              },
+              {
+                "key": "100",
+                "label": "Full",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropWater",
+                  "amount": 1,
+                  "displayName": "Water Bucket",
+                  "tooltip": [
+                    "Full"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "cropFertilizer",
+            "label": "Fert",
+            "minimumKey": "0",
+            "defaultKey": "100",
+            "tiers": [
+              {
+                "key": "0",
+                "label": "None",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropFertilizer",
+                  "amount": 1,
+                  "displayName": "Fertilizer",
+                  "tooltip": [
+                    "None"
+                  ]
+                }
+              },
+              {
+                "key": "50",
+                "label": "Half",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropFertilizer",
+                  "amount": 1,
+                  "displayName": "Fertilizer",
+                  "tooltip": [
+                    "Half"
+                  ]
+                }
+              },
+              {
+                "key": "100",
+                "label": "Full",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropFertilizer",
+                  "amount": 1,
+                  "displayName": "Fertilizer",
+                  "tooltip": [
+                    "Full"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "cropSky",
+            "label": "Sky",
+            "minimumKey": "no",
+            "defaultKey": "yes",
+            "tiers": [
+              {
+                "key": "no",
+                "label": "Covered",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropSky",
+                  "amount": 1,
+                  "displayName": "Daylight Detector",
+                  "tooltip": [
+                    "Covered"
+                  ]
+                }
+              },
+              {
+                "key": "yes",
+                "label": "Open",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropSky",
+                  "amount": 1,
+                  "displayName": "Daylight Detector",
+                  "tooltip": [
+                    "Open"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "cropBiome",
+            "label": "Biome",
+            "minimumKey": "none",
+            "defaultKey": "two-tags",
+            "tiers": [
+              {
+                "key": "none",
+                "label": "None",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropBiome",
+                  "amount": 1,
+                  "displayName": "Grass Block",
+                  "tooltip": [
+                    "None"
+                  ]
+                }
+              },
+              {
+                "key": "humid-60",
+                "label": "60%",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropBiome",
+                  "amount": 1,
+                  "displayName": "Grass Block",
+                  "tooltip": [
+                    "60%"
+                  ]
+                }
+              },
+              {
+                "key": "humid-70",
+                "label": "70%",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropBiome",
+                  "amount": 1,
+                  "displayName": "Grass Block",
+                  "tooltip": [
+                    "70%"
+                  ]
+                }
+              },
+              {
+                "key": "humid",
+                "label": "80%",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropBiome",
+                  "amount": 1,
+                  "displayName": "Grass Block",
+                  "tooltip": [
+                    "80%"
+                  ]
+                }
+              },
+              {
+                "key": "one-tag",
+                "label": "1 Tag",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropBiome",
+                  "amount": 1,
+                  "displayName": "Grass Block",
+                  "tooltip": [
+                    "1 Tag"
+                  ]
+                }
+              },
+              {
+                "key": "two-tags",
+                "label": "2 Tags",
+                "resource": {
+                  "kind": "item",
+                  "id": "factoryflow:cropBiome",
+                  "amount": 1,
+                  "displayName": "Grass Block",
+                  "tooltip": [
+                    "2 Tags"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Crop Farm",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "cropsnh:cropsnh:evilOre"
+        },
+        "metadata": {
+          "cropsNh": {
+            "cropId": "cropsnh:evilOre",
+            "tier": 8,
+            "growthPoints": 1600,
+            "dropChance": 0.66342044,
+            "growthCycleTicks": 256,
+            "growthMultiplier": 1,
+            "minSeedBedTier": -1,
+            "biomeTags": [
+              "DRY",
+              "HOT",
+              "NETHER"
+            ],
+            "soils": [
+              "Netherrack",
+              "Netherrack",
+              "Fancy Netherrack Brick",
+              "Netherrack Brick"
+            ],
+            "drops": [
+              {
+                "id": "gregtech:gt.metaitem.01@2522",
+                "stackSize": 1,
+                "weight": 6666
+              },
+              {
+                "id": "gregtech:gt.metaitem.01@2516",
+                "stackSize": 1,
+                "weight": 1667
+              },
+              {
+                "id": "minecraft:quartz",
+                "stackSize": 1,
+                "weight": 1667
+              }
+            ]
+          }
+        },
+        "nei": {
+          "slots": [
+            {
+              "side": "input",
+              "kind": "item",
+              "slotIndex": 0,
+              "x": 34,
+              "y": 35
+            },
+            {
+              "side": "output",
+              "kind": "item",
+              "slotIndex": 0,
+              "x": 124,
+              "y": 35
+            },
+            {
+              "side": "output",
+              "kind": "item",
+              "slotIndex": 1,
+              "x": 142,
+              "y": 35
+            },
+            {
+              "side": "output",
+              "kind": "item",
+              "slotIndex": 2,
+              "x": 160,
+              "y": 35
+            }
+          ],
+          "progressBars": [
+            {
+              "x": 78,
+              "y": 35,
+              "width": 24,
+              "height": 17,
+              "direction": "right",
+              "texture": "arrow"
+            }
+          ]
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-macerator:aabb1f47b27b1203",
+        "name": "Macerator: Nether Quartz Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Macerator",
+        "minimumTier": "ULV",
+        "durationTicks": 400,
+        "eut": 2,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "minecraft:quartz",
+            "amount": 1,
+            "displayName": "Nether Quartz",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nether_quartz-0d4f49e97c37.png",
+            "dominantColor": "#9f9085",
+            "modId": "minecraft"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2522",
+            "amount": 1,
+            "displayName": "Nether Quartz Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nether_quartz_dust-62e72d433ef1.png",
+            "dominantColor": "#887c7c",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "macerator",
+            "label": "Macerator",
+            "kind": "single",
+            "machineType": "Macerator",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          },
+          {
+            "id": "high-pressure-steam-macerator",
+            "label": "High Pressure Steam Macerator",
+            "kind": "single",
+            "machineType": "High Pressure Steam Macerator",
+            "minimumTier": "ULV"
+          },
+          {
+            "id": "steam-macerator",
+            "label": "Steam Macerator",
+            "kind": "single",
+            "machineType": "Steam Macerator",
+            "minimumTier": "ULV"
+          },
+          {
+            "id": "industrial-maceration-stack",
+            "label": "Industrial Maceration Stack",
+            "kind": "multiblock",
+            "machineType": "Industrial Maceration Stack",
+            "minimumTier": "ULV",
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-2",
+                "defaultKey": "fixed-2",
+                "tiers": [
+                  {
+                    "key": "fixed-2",
+                    "label": "2 Parallels",
+                    "parallelMultiplier": 2,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-2",
+                      "amount": 1,
+                      "displayName": "2 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 2"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "steam-grinder",
+            "label": "Steam Grinder",
+            "kind": "multiblock",
+            "machineType": "Steam Grinder",
+            "minimumTier": "ULV",
+            "durationTicks": 320,
+            "machineConfigControls": [
+              {
+                "id": "steamPressure",
+                "label": "Pressure",
+                "minimumKey": "normal",
+                "defaultKey": "normal",
+                "tiers": [
+                  {
+                    "key": "normal",
+                    "label": "Normal Pressure",
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_normal",
+                      "amount": 1,
+                      "displayName": "Normal Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  },
+                  {
+                    "key": "high",
+                    "label": "High Pressure",
+                    "durationMultiplier": 0.5,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/steam_pressure_high",
+                      "amount": 1,
+                      "displayName": "High Pressure",
+                      "tooltip": [
+                        "Steam machine build",
+                        "Doubles speed and steam usage",
+                        "High-Pressure Doubles Speed and Steam Usage"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-8",
+                "defaultKey": "fixed-8",
+                "tiers": [
+                  {
+                    "key": "fixed-8",
+                    "label": "8 Parallels",
+                    "parallelMultiplier": 8,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-8",
+                      "amount": 1,
+                      "displayName": "8 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 8"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "windmill",
+            "label": "Windmill",
+            "kind": "multiblock",
+            "machineType": "Windmill",
+            "minimumTier": "ULV",
+            "durationTicks": 3200
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Macerator",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.macerator:aabb1f47b27b1203"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.macerator",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-largechemicalreactor:1bfdaafee44e75a7",
+        "name": "Large Chemical Reactor: Raw Silicon Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Large Chemical Reactor",
+        "minimumTier": "ULV",
+        "durationTicks": 100,
+        "eut": 7,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2522",
+            "amount": 3,
+            "displayName": "Nether Quartz Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/nether_quartz_dust-62e72d433ef1.png",
+            "dominantColor": "#887c7c",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2018",
+            "amount": 2,
+            "displayName": "Magnesium Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/magnesium_dust-9159fd2af60a.png",
+            "dominantColor": "#c49999",
+            "modId": "gregtech"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2020",
+            "amount": 1,
+            "displayName": "Raw Silicon Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/raw_silicon_dust-7838a6c1675a.png",
+            "dominantColor": "#2d2d3c",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2621",
+            "amount": 4,
+            "displayName": "Magnesia Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/magnesia_dust-bd3ed1a6f051.png",
+            "dominantColor": "#897979",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "large-chemical-reactor",
+            "label": "Large Chemical Reactor",
+            "kind": "multiblock",
+            "machineType": "Large Chemical Reactor",
+            "minimumTier": "ULV"
+          },
+          {
+            "id": "mega-chemical-reactor",
+            "label": "Mega Chemical Reactor",
+            "kind": "multiblock",
+            "machineType": "Mega Chemical Reactor",
+            "minimumTier": "ULV",
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-256",
+                "defaultKey": "fixed-256",
+                "tiers": [
+                  {
+                    "key": "fixed-256",
+                    "label": "256 Parallels",
+                    "parallelMultiplier": 256,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-256",
+                      "amount": 1,
+                      "displayName": "256 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 256"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Large Chemical Reactor",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.largechemicalreactor:1bfdaafee44e75a7"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.largechemicalreactor",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-largechemicalreactor:65f8428514670aea",
+        "name": "Large Chemical Reactor: Raw Silicon Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Large Chemical Reactor",
+        "minimumTier": "ULV",
+        "durationTicks": 100,
+        "eut": 7,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2516",
+            "amount": 3,
+            "displayName": "Certus Quartz Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/certus_quartz_dust-212622cb6edb.png",
+            "dominantColor": "#7c7c88",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2018",
+            "amount": 2,
+            "displayName": "Magnesium Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/magnesium_dust-9159fd2af60a.png",
+            "dominantColor": "#c49999",
+            "modId": "gregtech"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2020",
+            "amount": 1,
+            "displayName": "Raw Silicon Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/raw_silicon_dust-7838a6c1675a.png",
+            "dominantColor": "#2d2d3c",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2621",
+            "amount": 4,
+            "displayName": "Magnesia Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/magnesia_dust-bd3ed1a6f051.png",
+            "dominantColor": "#897979",
+            "modId": "gregtech"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "large-chemical-reactor",
+            "label": "Large Chemical Reactor",
+            "kind": "multiblock",
+            "machineType": "Large Chemical Reactor",
+            "minimumTier": "ULV"
+          },
+          {
+            "id": "mega-chemical-reactor",
+            "label": "Mega Chemical Reactor",
+            "kind": "multiblock",
+            "machineType": "Mega Chemical Reactor",
+            "minimumTier": "ULV",
+            "machineConfigControls": [
+              {
+                "id": "machineParallel",
+                "label": "Parallel",
+                "minimumKey": "fixed-256",
+                "defaultKey": "fixed-256",
+                "tiers": [
+                  {
+                    "key": "fixed-256",
+                    "label": "256 Parallels",
+                    "parallelMultiplier": 256,
+                    "resource": {
+                      "kind": "item",
+                      "id": "factoryflow:machine_config/fixed-256",
+                      "amount": 1,
+                      "displayName": "256 Parallels",
+                      "tooltip": [
+                        "Imported from machine catalyst tooltip",
+                        "Parallels: 256"
+                      ],
+                      "consumed": false
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Large Chemical Reactor",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.largechemicalreactor:65f8428514670aea"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.largechemicalreactor",
+          "specialValue": 0
+        }
+      },
+      {
+        "id": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-electrolyzer:0096af65d2145492",
+        "name": "Electrolyzer: Magnesium Dust",
+        "kind": "gregtech_machine",
+        "category": "gregtech",
+        "machineType": "Electrolyzer",
+        "minimumTier": "LV",
+        "durationTicks": 40,
+        "eut": 30,
+        "inputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2621",
+            "amount": 2,
+            "displayName": "Magnesia Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/magnesia_dust-bd3ed1a6f051.png",
+            "dominantColor": "#897979",
+            "modId": "gregtech"
+          }
+        ],
+        "outputs": [
+          {
+            "kind": "item",
+            "id": "gregtech:gt.metaitem.01@2018",
+            "amount": 1,
+            "displayName": "Magnesium Dust",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/magnesium_dust-9159fd2af60a.png",
+            "dominantColor": "#c49999",
+            "modId": "gregtech"
+          },
+          {
+            "kind": "fluid",
+            "id": "oxygen",
+            "amount": 1000,
+            "displayName": "Oxygen",
+            "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-7d05b1d0b0a5.png",
+            "dominantColor": "#00799e"
+          }
+        ],
+        "machineHandlers": [
+          {
+            "id": "electrolyzer",
+            "label": "Electrolyzer",
+            "kind": "single",
+            "machineType": "Electrolyzer",
+            "minimumTier": "LV",
+            "maximumTier": "UMV",
+            "availableTiers": [
+              "LV",
+              "MV",
+              "HV",
+              "EV",
+              "IV",
+              "LuV",
+              "ZPM",
+              "UV",
+              "UHV",
+              "UEV",
+              "UIV",
+              "UMV"
+            ]
+          }
+        ],
+        "specialValue": 0,
+        "notes": "Exported by the GTNH calculation oracle from gregtech.api.recipe.RecipeMap.",
+        "source": {
+          "datasetVersionId": "stable-2.9.2",
+          "recipeMap": "Electrolyzer",
+          "exporter": "gtnh-oracle",
+          "rawRecipeId": "gt.recipe.electrolyzer:0096af65d2145492"
+        },
+        "nei": {
+          "additionalInfo": [
+            "Special value: 0"
+          ]
+        },
+        "metadata": {
+          "recipeMapId": "gt.recipe.electrolyzer",
+          "specialValue": 0
+        }
+      }
+    ],
+    "nodes": [
+      {
+        "id": "node-a8b63210-ff5b-49e8-9ec0-3ac7a7d63fc0",
+        "recipeId": "oracle:local-2.9.0-beta-2:cropsnh-crop:cropsnh:cropsnh-evilore",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "NONE",
+        "enabled": true,
+        "position": {
+          "x": 0,
+          "y": 0
+        }
+      },
+      {
+        "id": "node-d0d3a521-124f-4088-82d4-60f84a5207b3",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-macerator:aabb1f47b27b1203",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "EV",
+        "powerEuT": 2048,
+        "hatchVoltageTier": "EV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "enabled": true,
+        "position": {
+          "x": 440,
+          "y": 260
+        }
+      },
+      {
+        "id": "node-132d3b05-36fa-4d0b-9d65-aa37c550fe19",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-largechemicalreactor:1bfdaafee44e75a7",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "EV",
+        "powerEuT": 2048,
+        "hatchVoltageTier": "EV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "enabled": true,
+        "position": {
+          "x": 880,
+          "y": -120
+        }
+      },
+      {
+        "id": "node-ccf53514-ec46-43f3-8ad0-5fe3a22c6f41",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-largechemicalreactor:65f8428514670aea",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "EV",
+        "powerEuT": 2048,
+        "hatchVoltageTier": "EV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "enabled": true,
+        "position": {
+          "x": 880,
+          "y": 200
+        }
+      },
+      {
+        "id": "node-a0f8a840-55cd-47b7-ae06-4e02f588e81c",
+        "recipeId": "oracle:local-2.9.0-beta-2:gregtech:gt-recipe-electrolyzer:0096af65d2145492",
+        "machineCount": 1,
+        "parallel": 1,
+        "overclockTier": "EV",
+        "powerEuT": 2048,
+        "hatchVoltageTier": "EV",
+        "hatchAmps": 1,
+        "powerInputMode": "amps",
+        "enabled": true,
+        "position": {
+          "x": 1320,
+          "y": 40
+        }
+      }
+    ],
+    "storages": [
+      {
+        "id": "storage-652e3bed-2875-4c07-8658-4135cf40e7f5",
+        "kind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2020",
+        "displayName": "Raw Silicon Dust",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/raw_silicon_dust-7838a6c1675a.png",
+        "dominantColor": "#2d2d3c",
+        "targetPerSecond": 0.5,
+        "targetMode": "exact",
+        "position": {
+          "x": 1900,
+          "y": -120
+        }
+      },
+      {
+        "id": "storage-78c5f83a-9977-43c7-ac6c-4d71fbd338ff",
+        "kind": "fluid",
+        "resourceId": "oxygen",
+        "displayName": "Oxygen",
+        "iconPath": "/datasets/gtnh/stable-2.9.2/textures/rendered/oxygen-7d05b1d0b0a5.png",
+        "dominantColor": "#00799e",
+        "position": {
+          "x": 1900,
+          "y": 120
+        }
+      }
+    ],
+    "annotations": [
+      {
+        "id": "annotation-9f61d6c7-27b1-4685-85fb-711ef7c6ef46",
+        "kind": "box",
+        "text": "Raw Silicon from Evil Ore crops, Magnesium loop",
+        "position": {
+          "x": -60,
+          "y": -220
+        },
+        "size": {
+          "width": 1820,
+          "height": 720
+        }
+      }
+    ],
+    "pockets": [],
+    "edges": [
+      {
+        "id": "edge-525704dd-f681-43c6-a6fd-6650ea5ab369",
+        "source": "node-a8b63210-ff5b-49e8-9ec0-3ac7a7d63fc0",
+        "target": "node-132d3b05-36fa-4d0b-9d65-aa37c550fe19",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402522:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402522:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2522",
+        "label": "Nether Quartz Dust"
+      },
+      {
+        "id": "edge-afe61c36-4ecd-42a0-a724-b2da07757a91",
+        "source": "node-a8b63210-ff5b-49e8-9ec0-3ac7a7d63fc0",
+        "target": "node-d0d3a521-124f-4088-82d4-60f84a5207b3",
+        "sourceHandle": "output:item:minecraft%3Aquartz:2",
+        "targetHandle": "input:item:minecraft%3Aquartz:0",
+        "resourceKind": "item",
+        "resourceId": "minecraft:quartz",
+        "label": "Nether Quartz"
+      },
+      {
+        "id": "edge-61c05b73-086e-42d0-b1b0-7759a9e12e33",
+        "source": "node-d0d3a521-124f-4088-82d4-60f84a5207b3",
+        "target": "node-132d3b05-36fa-4d0b-9d65-aa37c550fe19",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402522:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402522:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2522",
+        "label": "Nether Quartz Dust"
+      },
+      {
+        "id": "edge-f15ab184-4b33-4cf0-838b-182c288aca77",
+        "source": "node-a8b63210-ff5b-49e8-9ec0-3ac7a7d63fc0",
+        "target": "node-ccf53514-ec46-43f3-8ad0-5fe3a22c6f41",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402516:1",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402516:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2516",
+        "label": "Certus Quartz Dust"
+      },
+      {
+        "id": "edge-2c04ead9-eb84-41b9-9a45-04657667b2ab",
+        "source": "node-132d3b05-36fa-4d0b-9d65-aa37c550fe19",
+        "target": "storage-652e3bed-2875-4c07-8658-4135cf40e7f5",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402020:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402020",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2020",
+        "label": "Raw Silicon Dust"
+      },
+      {
+        "id": "edge-f5e135dc-852b-44fb-a233-33770d6f37b1",
+        "source": "node-ccf53514-ec46-43f3-8ad0-5fe3a22c6f41",
+        "target": "storage-652e3bed-2875-4c07-8658-4135cf40e7f5",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402020:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402020",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2020",
+        "label": "Raw Silicon Dust"
+      },
+      {
+        "id": "edge-1f3ea7e1-63d2-4064-ac3a-71a7047920ec",
+        "source": "node-132d3b05-36fa-4d0b-9d65-aa37c550fe19",
+        "target": "node-a0f8a840-55cd-47b7-ae06-4e02f588e81c",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402621:1",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402621:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2621",
+        "label": "Magnesia Dust"
+      },
+      {
+        "id": "edge-b02da9bc-e4d2-4985-abe8-2eef8756aab9",
+        "source": "node-ccf53514-ec46-43f3-8ad0-5fe3a22c6f41",
+        "target": "node-a0f8a840-55cd-47b7-ae06-4e02f588e81c",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402621:1",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402621:0",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2621",
+        "label": "Magnesia Dust"
+      },
+      {
+        "id": "edge-1524c5b2-dd36-44a9-a977-47df5d2aa153",
+        "source": "node-a0f8a840-55cd-47b7-ae06-4e02f588e81c",
+        "target": "node-132d3b05-36fa-4d0b-9d65-aa37c550fe19",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402018:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402018:1",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2018",
+        "label": "Magnesium Dust"
+      },
+      {
+        "id": "edge-421488cf-de6f-4d84-a0e4-17db85a90bca",
+        "source": "node-a0f8a840-55cd-47b7-ae06-4e02f588e81c",
+        "target": "node-ccf53514-ec46-43f3-8ad0-5fe3a22c6f41",
+        "sourceHandle": "output:item:gregtech%3Agt.metaitem.01%402018:0",
+        "targetHandle": "input:item:gregtech%3Agt.metaitem.01%402018:1",
+        "resourceKind": "item",
+        "resourceId": "gregtech:gt.metaitem.01@2018",
+        "label": "Magnesium Dust"
+      },
+      {
+        "id": "edge-d3bb882b-2a5e-45f6-90e8-1e2d91f2c385",
+        "source": "node-a0f8a840-55cd-47b7-ae06-4e02f588e81c",
+        "target": "storage-78c5f83a-9977-43c7-ac6c-4d71fbd338ff",
+        "sourceHandle": "output:fluid:oxygen:1",
+        "targetHandle": "input:fluid:oxygen",
+        "resourceKind": "fluid",
+        "resourceId": "oxygen",
+        "label": "Oxygen"
+      }
+    ],
+    "fuelProfiles": [
+      {
+        "id": "benzene",
+        "name": "Benzene",
+        "fuelFluidId": "benzene",
+        "euPerLiter": 32000,
+        "notes": "GTNH generator fuel value."
+      },
+      {
+        "id": "biodiesel",
+        "name": "Biodiesel",
+        "fuelFluidId": "biodiesel",
+        "euPerLiter": 12800,
+        "notes": "GTNH generator fuel value."
+      },
+      {
+        "id": "steam",
+        "name": "Steam",
+        "fuelFluidId": "steam",
+        "euPerLiter": 16,
+        "notes": "GTNH steam turbine value."
+      }
+    ],
+    "selectedFuelProfileId": "biodiesel",
+    "notes": "Evil Ore crops give quartz dust; Magnesium reduces it to Raw Silicon, and the Electrolyzer returns the Magnesium.",
+    "metadata": {
+      "createdAt": "2026-12-07T15:51:49.390Z",
+      "updatedAt": "2026-12-07T15:51:49.390Z"
+    }
+  }
+}
